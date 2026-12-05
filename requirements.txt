@@ -1,0 +1,8 @@
+# scikit-learn con versión exacta: los modelos .joblib solo se cargan bien con la misma versión
+scikit-learn==1.9.1
+pandas>=2.2
+numpy>=2.0  # los modelos se guardaron con numpy 2
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.4
+streamlit>=1.40

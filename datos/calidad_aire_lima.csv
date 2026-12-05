@@ -1,0 +1,1096 @@
+Fecha,Estación,Temperatura (°C),Humedad relativa (%),Velocidad del viento (m/s),PM2.5 (µg/m³),Calidad del aire
+2025-01-01,Ate (Pariachi),24.1,70.8,3.3,25.2,Mala
+2025-01-02,Ate (Pariachi),22.3,69.8,2.9,23.3,Moderada
+2025-01-03,Ate (Pariachi),23.9,71.6,3.3,24.7,Moderada
+2025-01-04,Ate (Pariachi),24.0,79.5,3.1,21.3,Moderada
+2025-01-05,Ate (Pariachi),24.2,71.2,3.3,18.2,Moderada
+2025-01-06,Ate (Pariachi),23.8,72.3,3.5,21.0,Moderada
+2025-01-07,Ate (Pariachi),23.6,73.6,3.1,25.2,Mala
+2025-01-08,Ate (Pariachi),24.2,76.7,4.1,19.6,Moderada
+2025-01-09,Ate (Pariachi),23.5,71.7,3.2,27.2,Mala
+2025-01-10,Ate (Pariachi),23.8,71.6,2.3,30.3,Mala
+2025-01-11,Ate (Pariachi),24.5,77.2,2.4,27.6,Mala
+2025-01-12,Ate (Pariachi),24.0,75.9,3.3,20.6,Moderada
+2025-01-13,Ate (Pariachi),24.4,75.3,3.0,27.0,Mala
+2025-01-14,Ate (Pariachi),22.7,73.7,2.5,25.3,Mala
+2025-01-15,Ate (Pariachi),23.7,,2.3,37.1,Mala
+2025-01-16,Ate (Pariachi),22.6,73.7,2.9,28.1,Mala
+2025-01-17,Ate (Pariachi),24.5,78.2,2.6,,
+2025-01-18,Ate (Pariachi),24.6,74.2,2.0,23.7,Moderada
+2025-01-19,Ate (Pariachi),23.2,77.0,2.9,25.1,Mala
+2025-01-20,Ate (Pariachi),23.6,75.6,3.2,23.3,Moderada
+2025-01-21,Ate (Pariachi),24.3,72.4,2.6,24.2,Moderada
+2025-01-22,Ate (Pariachi),22.9,76.9,2.5,29.2,Mala
+2025-01-23,Ate (Pariachi),24.3,76.8,3.2,23.8,Moderada
+2025-01-24,Ate (Pariachi),23.6,74.7,1.8,27.3,Mala
+2025-01-25,Ate (Pariachi),22.8,71.0,3.0,19.3,Moderada
+2025-01-26,Ate (Pariachi),23.6,80.2,2.6,28.0,Mala
+2025-01-27,Ate (Pariachi),23.2,74.2,2.2,28.3,Mala
+2025-01-28,Ate (Pariachi),24.6,68.1,3.1,22.1,Moderada
+2025-01-29,Ate (Pariachi),23.4,69.2,2.8,21.7,Moderada
+2025-01-30,Ate (Pariachi),24.1,75.1,3.8,20.7,Moderada
+2025-01-31,Ate (Pariachi),23.1,75.7,2.9,31.8,Mala
+2025-02-01,Ate (Pariachi),25.3,75.4,3.7,14.0,Moderada
+2025-02-02,Ate (Pariachi),24.1,70.3,2.6,14.8,Moderada
+2025-02-03,Ate (Pariachi),25.1,73.1,1.9,22.1,Moderada
+2025-02-04,Ate (Pariachi),24.9,77.4,4.0,27.6,Mala
+2025-02-05,Ate (Pariachi),24.9,70.0,1.5,29.5,Mala
+2025-02-06,Ate (Pariachi),23.9,72.3,2.4,22.4,Moderada
+2025-02-07,Ate (Pariachi),25.5,74.6,2.7,18.2,Moderada
+2025-02-08,Ate (Pariachi),23.3,72.1,2.8,26.1,Mala
+2025-02-09,Ate (Pariachi),24.7,77.9,2.5,17.1,Moderada
+2025-02-10,Ate (Pariachi),23.8,71.1,4.1,14.6,Moderada
+2025-02-11,Ate (Pariachi),25.3,70.4,3.4,18.6,Moderada
+2025-02-12,Ate (Pariachi),24.5,73.8,2.4,24.8,Moderada
+2025-02-13,Ate (Pariachi),24.2,69.1,2.0,24.6,Moderada
+2025-02-14,Ate (Pariachi),25.9,74.6,2.7,21.8,Moderada
+2025-02-15,Ate (Pariachi),25.6,,2.6,24.1,Moderada
+2025-02-16,Ate (Pariachi),24.9,80.1,2.9,15.9,Moderada
+2025-02-17,Ate (Pariachi),23.5,80.6,3.8,19.5,Moderada
+2025-02-18,Ate (Pariachi),24.3,79.8,2.1,24.0,Moderada
+2025-02-19,Ate (Pariachi),25.1,72.4,2.8,19.8,Moderada
+2025-02-20,Ate (Pariachi),24.9,79.6,2.9,24.9,Moderada
+2025-02-21,Ate (Pariachi),23.0,73.8,2.3,20.8,Moderada
+2025-02-22,Ate (Pariachi),23.9,72.7,3.3,14.5,Moderada
+2025-02-23,Ate (Pariachi),24.6,72.1,2.6,21.2,Moderada
+2025-02-24,Ate (Pariachi),25.0,79.3,2.7,20.8,Moderada
+2025-02-25,Ate (Pariachi),24.4,75.0,2.9,18.0,Moderada
+2025-02-26,Ate (Pariachi),24.7,74.9,4.3,,
+2025-02-27,Ate (Pariachi),23.9,72.9,1.9,,
+2025-02-28,Ate (Pariachi),24.9,78.8,2.4,22.7,Moderada
+2025-03-01,Ate (Pariachi),22.4,74.3,2.1,17.5,Moderada
+2025-03-02,Ate (Pariachi),23.4,74.6,1.6,15.5,Moderada
+2025-03-03,Ate (Pariachi),25.8,69.9,2.0,22.5,Moderada
+2025-03-04,Ate (Pariachi),26.4,70.3,2.5,15.8,Moderada
+2025-03-05,Ate (Pariachi),25.5,71.1,2.6,17.3,Moderada
+2025-03-06,Ate (Pariachi),24.4,73.5,2.6,13.3,Moderada
+2025-03-07,Ate (Pariachi),23.9,73.9,2.8,14.6,Moderada
+2025-03-08,Ate (Pariachi),24.5,79.1,2.8,16.7,Moderada
+2025-03-09,Ate (Pariachi),24.1,75.0,2.3,16.4,Moderada
+2025-03-10,Ate (Pariachi),24.0,83.4,3.6,,
+2025-03-11,Ate (Pariachi),23.5,70.6,3.4,14.2,Moderada
+2025-03-12,Ate (Pariachi),24.5,68.0,3.3,14.0,Moderada
+2025-03-13,Ate (Pariachi),23.2,73.1,2.9,16.1,Moderada
+2025-03-14,Ate (Pariachi),23.9,74.6,2.5,17.6,Moderada
+2025-03-15,Ate (Pariachi),25.3,64.7,2.6,13.2,Moderada
+2025-03-16,Ate (Pariachi),24.3,73.5,1.6,,
+2025-03-17,Ate (Pariachi),25.5,68.9,3.2,12.3,Buena
+2025-03-18,Ate (Pariachi),24.1,70.8,2.5,19.7,Moderada
+2025-03-19,Ate (Pariachi),24.6,81.9,3.4,16.8,Moderada
+2025-03-20,Ate (Pariachi),25.5,76.8,3.2,14.1,Moderada
+2025-03-21,Ate (Pariachi),24.2,72.2,3.3,11.8,Buena
+2025-03-22,Ate (Pariachi),24.7,74.2,3.4,14.6,Moderada
+2025-03-23,Ate (Pariachi),25.6,77.9,1.8,18.0,Moderada
+2025-03-24,Ate (Pariachi),23.2,,3.6,15.3,Moderada
+2025-03-25,Ate (Pariachi),23.5,70.9,2.7,,
+2025-03-26,Ate (Pariachi),23.6,76.2,3.4,16.4,Moderada
+2025-03-27,Ate (Pariachi),22.3,76.2,2.7,18.8,Moderada
+2025-03-28,Ate (Pariachi),25.4,66.7,2.3,16.5,Moderada
+2025-03-29,Ate (Pariachi),22.8,80.9,2.9,19.0,Moderada
+2025-03-30,Ate (Pariachi),23.6,78.3,3.3,13.7,Moderada
+2025-03-31,Ate (Pariachi),24.3,76.1,2.2,18.6,Moderada
+2025-04-01,Ate (Pariachi),22.4,79.5,3.1,18.3,Moderada
+2025-04-02,Ate (Pariachi),22.4,83.9,2.1,25.9,Mala
+2025-04-03,Ate (Pariachi),22.7,81.4,2.5,30.3,Mala
+2025-04-04,Ate (Pariachi),23.2,81.4,2.8,32.2,Mala
+2025-04-05,Ate (Pariachi),22.3,70.0,3.5,14.9,Moderada
+2025-04-06,Ate (Pariachi),22.6,83.2,1.5,24.1,Moderada
+2025-04-07,Ate (Pariachi),21.2,74.8,2.8,23.9,Moderada
+2025-04-08,Ate (Pariachi),22.7,72.3,1.1,35.1,Mala
+2025-04-09,Ate (Pariachi),22.1,79.8,2.9,23.0,Moderada
+2025-04-10,Ate (Pariachi),23.1,78.9,2.8,19.8,Moderada
+2025-04-11,Ate (Pariachi),22.4,78.8,3.0,20.4,Moderada
+2025-04-12,Ate (Pariachi),22.9,76.9,2.4,24.7,Moderada
+2025-04-13,Ate (Pariachi),20.9,72.8,1.6,17.8,Moderada
+2025-04-14,Ate (Pariachi),22.0,81.0,2.3,27.1,Mala
+2025-04-15,Ate (Pariachi),23.4,83.3,2.5,30.9,Mala
+2025-04-16,Ate (Pariachi),22.6,74.7,2.1,19.7,Moderada
+2025-04-17,Ate (Pariachi),21.8,,3.0,27.6,Mala
+2025-04-18,Ate (Pariachi),21.4,79.6,1.9,32.1,Mala
+2025-04-19,Ate (Pariachi),22.4,70.7,3.1,15.8,Moderada
+2025-04-20,Ate (Pariachi),22.1,73.7,2.1,22.5,Moderada
+2025-04-21,Ate (Pariachi),22.3,79.3,2.7,28.2,Mala
+2025-04-22,Ate (Pariachi),22.2,72.1,3.1,18.0,Moderada
+2025-04-23,Ate (Pariachi),23.4,79.5,2.4,25.4,Mala
+2025-04-24,Ate (Pariachi),24.1,86.3,2.5,25.9,Mala
+2025-04-25,Ate (Pariachi),23.4,74.6,2.7,20.8,Moderada
+2025-04-26,Ate (Pariachi),22.8,74.7,1.5,20.3,Moderada
+2025-04-27,Ate (Pariachi),21.6,76.2,2.3,28.1,Mala
+2025-04-28,Ate (Pariachi),23.4,74.2,2.7,19.4,Moderada
+2025-04-29,Ate (Pariachi),22.3,78.7,2.9,21.1,Moderada
+2025-04-30,Ate (Pariachi),23.4,73.4,2.5,31.6,Mala
+2025-05-01,Ate (Pariachi),20.7,87.7,2.4,43.3,Mala
+2025-05-02,Ate (Pariachi),20.5,81.3,1.8,45.0,Mala
+2025-05-03,Ate (Pariachi),19.8,84.7,3.0,33.4,Mala
+2025-05-04,Ate (Pariachi),20.3,83.8,2.1,39.6,Mala
+2025-05-05,Ate (Pariachi),19.0,80.7,1.1,47.1,Mala
+2025-05-06,Ate (Pariachi),21.6,85.6,1.9,34.3,Mala
+2025-05-07,Ate (Pariachi),18.1,79.8,3.8,30.6,Mala
+2025-05-08,Ate (Pariachi),20.1,83.9,1.4,50.7,Mala
+2025-05-09,Ate (Pariachi),20.6,81.7,2.8,34.7,Mala
+2025-05-10,Ate (Pariachi),21.0,79.2,2.8,36.6,Mala
+2025-05-11,Ate (Pariachi),19.7,78.4,3.1,24.8,Moderada
+2025-05-12,Ate (Pariachi),21.6,80.2,3.2,29.3,Mala
+2025-05-13,Ate (Pariachi),20.7,88.3,2.1,37.4,Mala
+2025-05-14,Ate (Pariachi),20.1,83.8,1.4,58.2,Mala
+2025-05-15,Ate (Pariachi),20.1,86.6,0.9,64.6,Mala
+2025-05-16,Ate (Pariachi),19.2,78.7,2.4,34.4,Mala
+2025-05-17,Ate (Pariachi),20.3,81.4,2.4,28.7,Mala
+2025-05-18,Ate (Pariachi),21.1,84.7,2.5,33.2,Mala
+2025-05-19,Ate (Pariachi),20.7,90.1,2.2,40.3,Mala
+2025-05-20,Ate (Pariachi),19.9,77.9,1.6,39.2,Mala
+2025-05-21,Ate (Pariachi),20.4,83.3,2.3,33.6,Mala
+2025-05-22,Ate (Pariachi),21.2,85.0,2.2,35.4,Mala
+2025-05-23,Ate (Pariachi),20.9,82.8,1.4,48.8,Mala
+2025-05-24,Ate (Pariachi),20.7,78.4,2.4,25.3,Mala
+2025-05-25,Ate (Pariachi),21.6,87.0,2.1,36.2,Mala
+2025-05-26,Ate (Pariachi),18.6,77.4,2.1,32.6,Mala
+2025-05-27,Ate (Pariachi),21.1,90.0,1.6,45.1,Mala
+2025-05-28,Ate (Pariachi),20.7,88.4,1.6,53.2,Mala
+2025-05-29,Ate (Pariachi),22.0,75.4,1.5,38.1,Mala
+2025-05-30,Ate (Pariachi),20.1,85.3,2.4,29.2,Mala
+2025-05-31,Ate (Pariachi),20.9,79.7,3.1,25.2,Mala
+2025-06-01,Ate (Pariachi),18.5,87.2,2.7,43.1,Mala
+2025-06-02,Ate (Pariachi),17.7,87.2,1.6,68.8,Mala
+2025-06-03,Ate (Pariachi),17.9,86.8,1.7,51.5,Mala
+2025-06-04,Ate (Pariachi),19.6,86.0,1.8,70.0,Mala
+2025-06-05,Ate (Pariachi),18.6,85.1,2.4,44.7,Mala
+2025-06-06,Ate (Pariachi),19.4,82.9,2.0,63.7,Mala
+2025-06-07,Ate (Pariachi),18.2,75.3,3.2,,
+2025-06-08,Ate (Pariachi),18.7,77.3,2.0,38.5,Mala
+2025-06-09,Ate (Pariachi),18.8,80.5,2.5,,
+2025-06-10,Ate (Pariachi),17.8,87.8,3.4,43.0,Mala
+2025-06-11,Ate (Pariachi),18.7,84.4,2.6,35.5,Mala
+2025-06-12,Ate (Pariachi),19.1,83.4,3.3,37.5,Mala
+2025-06-13,Ate (Pariachi),20.3,80.6,2.6,43.3,Mala
+2025-06-14,Ate (Pariachi),18.3,85.7,2.9,39.0,Mala
+2025-06-15,Ate (Pariachi),17.6,84.9,1.7,50.4,Mala
+2025-06-16,Ate (Pariachi),18.9,78.2,1.2,68.9,Mala
+2025-06-17,Ate (Pariachi),18.6,74.7,2.7,39.9,Mala
+2025-06-18,Ate (Pariachi),18.4,79.7,2.7,44.0,Mala
+2025-06-19,Ate (Pariachi),20.9,86.7,2.4,44.9,Mala
+2025-06-20,Ate (Pariachi),19.7,87.5,3.0,39.9,Mala
+2025-06-21,Ate (Pariachi),18.7,83.1,2.7,51.4,Mala
+2025-06-22,Ate (Pariachi),18.6,83.3,2.4,38.8,Mala
+2025-06-23,Ate (Pariachi),19.8,76.0,1.7,44.0,Mala
+2025-06-24,Ate (Pariachi),17.1,81.1,1.7,57.9,Mala
+2025-06-25,Ate (Pariachi),19.9,84.0,1.6,58.5,Mala
+2025-06-26,Ate (Pariachi),19.8,81.1,1.7,59.7,Mala
+2025-06-27,Ate (Pariachi),18.8,87.6,2.2,58.9,Mala
+2025-06-28,Ate (Pariachi),18.2,85.0,2.1,41.6,Mala
+2025-06-29,Ate (Pariachi),17.7,87.7,2.0,42.4,Mala
+2025-06-30,Ate (Pariachi),18.9,89.5,0.8,77.8,Mala
+2025-07-01,Ate (Pariachi),17.6,91.8,2.4,57.1,Mala
+2025-07-02,Ate (Pariachi),17.4,81.5,2.5,42.9,Mala
+2025-07-03,Ate (Pariachi),18.7,85.2,2.4,45.5,Mala
+2025-07-04,Ate (Pariachi),18.9,89.2,1.2,49.7,Mala
+2025-07-05,Ate (Pariachi),19.1,90.8,1.6,42.7,Mala
+2025-07-06,Ate (Pariachi),18.4,89.7,3.3,36.4,Mala
+2025-07-07,Ate (Pariachi),18.0,82.4,2.2,43.3,Mala
+2025-07-08,Ate (Pariachi),17.5,94.2,3.3,,
+2025-07-09,Ate (Pariachi),17.6,89.4,2.6,49.8,Mala
+2025-07-10,Ate (Pariachi),19.3,88.5,2.6,47.3,Mala
+2025-07-11,Ate (Pariachi),18.6,78.9,2.3,38.1,Mala
+2025-07-12,Ate (Pariachi),17.3,92.7,3.2,49.2,Mala
+2025-07-13,Ate (Pariachi),18.5,91.4,2.2,44.9,Mala
+2025-07-14,Ate (Pariachi),17.4,87.6,2.2,40.9,Mala
+2025-07-15,Ate (Pariachi),18.3,85.7,3.3,42.7,Mala
+2025-07-16,Ate (Pariachi),18.3,87.0,2.2,46.6,Mala
+2025-07-17,Ate (Pariachi),17.4,85.4,1.8,,
+2025-07-18,Ate (Pariachi),18.7,87.6,1.1,70.7,Mala
+2025-07-19,Ate (Pariachi),19.1,90.2,2.8,40.0,Mala
+2025-07-20,Ate (Pariachi),17.6,81.7,2.4,38.7,Mala
+2025-07-21,Ate (Pariachi),19.3,90.4,2.1,41.8,Mala
+2025-07-22,Ate (Pariachi),18.0,86.9,2.1,46.2,Mala
+2025-07-23,Ate (Pariachi),18.5,84.0,1.8,53.8,Mala
+2025-07-24,Ate (Pariachi),18.0,87.0,2.4,39.5,Mala
+2025-07-25,Ate (Pariachi),17.9,91.8,1.5,48.1,Mala
+2025-07-26,Ate (Pariachi),16.8,86.1,2.2,45.4,Mala
+2025-07-27,Ate (Pariachi),19.3,75.3,2.4,38.9,Mala
+2025-07-28,Ate (Pariachi),17.4,84.5,1.7,48.0,Mala
+2025-07-29,Ate (Pariachi),18.0,91.7,3.3,39.0,Mala
+2025-07-30,Ate (Pariachi),19.8,86.1,3.3,35.5,Mala
+2025-07-31,Ate (Pariachi),18.4,87.5,4.1,38.0,Mala
+2025-08-01,Ate (Pariachi),17.4,90.9,2.1,47.6,Mala
+2025-08-02,Ate (Pariachi),18.7,87.1,2.5,39.2,Mala
+2025-08-03,Ate (Pariachi),18.3,88.7,1.1,65.3,Mala
+2025-08-04,Ate (Pariachi),17.2,81.2,2.3,42.6,Mala
+2025-08-05,Ate (Pariachi),17.4,90.3,1.5,58.3,Mala
+2025-08-06,Ate (Pariachi),17.5,86.8,2.5,37.3,Mala
+2025-08-07,Ate (Pariachi),18.6,87.3,1.2,49.5,Mala
+2025-08-08,Ate (Pariachi),18.0,86.1,2.2,44.7,Mala
+2025-08-09,Ate (Pariachi),18.2,90.8,1.6,45.2,Mala
+2025-08-10,Ate (Pariachi),17.1,88.2,3.0,31.5,Mala
+2025-08-11,Ate (Pariachi),16.0,80.2,1.8,45.2,Mala
+2025-08-12,Ate (Pariachi),17.7,87.2,2.1,55.8,Mala
+2025-08-13,Ate (Pariachi),17.5,83.6,2.6,31.8,Mala
+2025-08-14,Ate (Pariachi),18.3,87.4,2.2,57.9,Mala
+2025-08-15,Ate (Pariachi),17.5,95.2,2.2,43.9,Mala
+2025-08-16,Ate (Pariachi),18.1,82.7,1.8,46.9,Mala
+2025-08-17,Ate (Pariachi),18.4,84.5,2.9,37.4,Mala
+2025-08-18,Ate (Pariachi),19.1,89.1,3.1,28.0,Mala
+2025-08-19,Ate (Pariachi),17.7,83.5,2.4,38.4,Mala
+2025-08-20,Ate (Pariachi),17.9,94.5,2.2,54.9,Mala
+2025-08-21,Ate (Pariachi),17.8,87.3,2.3,48.3,Mala
+2025-08-22,Ate (Pariachi),18.9,93.6,2.5,50.0,Mala
+2025-08-23,Ate (Pariachi),17.1,86.6,2.9,42.5,Mala
+2025-08-24,Ate (Pariachi),18.2,90.5,2.6,44.5,Mala
+2025-08-25,Ate (Pariachi),18.2,85.6,2.5,26.6,Mala
+2025-08-26,Ate (Pariachi),18.3,72.4,1.3,52.3,Mala
+2025-08-27,Ate (Pariachi),18.4,82.4,1.9,56.9,Mala
+2025-08-28,Ate (Pariachi),17.6,96.0,2.3,54.9,Mala
+2025-08-29,Ate (Pariachi),19.3,87.5,1.7,51.1,Mala
+2025-08-30,Ate (Pariachi),18.0,81.5,2.1,35.5,Mala
+2025-08-31,Ate (Pariachi),18.7,87.1,2.1,38.4,Mala
+2025-09-01,Ate (Pariachi),18.3,89.5,1.8,51.7,Mala
+2025-09-02,Ate (Pariachi),19.0,85.4,1.5,64.9,Mala
+2025-09-03,Ate (Pariachi),18.5,80.9,2.5,47.5,Mala
+2025-09-04,Ate (Pariachi),18.4,89.5,1.6,69.2,Mala
+2025-09-05,Ate (Pariachi),17.9,85.1,2.9,53.4,Mala
+2025-09-06,Ate (Pariachi),19.5,92.3,2.3,50.8,Mala
+2025-09-07,Ate (Pariachi),18.7,87.5,2.5,46.0,Mala
+2025-09-08,Ate (Pariachi),18.1,84.1,2.2,55.3,Mala
+2025-09-09,Ate (Pariachi),18.1,88.4,2.8,43.4,Mala
+2025-09-10,Ate (Pariachi),18.7,88.5,1.7,76.7,Mala
+2025-09-11,Ate (Pariachi),17.7,80.4,1.8,,
+2025-09-12,Ate (Pariachi),18.1,85.9,2.2,56.0,Mala
+2025-09-13,Ate (Pariachi),18.4,88.3,2.6,47.9,Mala
+2025-09-14,Ate (Pariachi),16.4,85.5,1.1,69.5,Mala
+2025-09-15,Ate (Pariachi),18.1,91.2,3.1,46.3,Mala
+2025-09-16,Ate (Pariachi),17.7,88.9,2.1,56.0,Mala
+2025-09-17,Ate (Pariachi),18.9,84.8,2.9,46.0,Mala
+2025-09-18,Ate (Pariachi),17.3,90.9,2.8,49.4,Mala
+2025-09-19,Ate (Pariachi),17.5,83.6,2.1,,
+2025-09-20,Ate (Pariachi),17.3,88.8,1.7,58.4,Mala
+2025-09-21,Ate (Pariachi),18.2,96.8,1.6,77.4,Mala
+2025-09-22,Ate (Pariachi),18.2,88.6,2.5,52.9,Mala
+2025-09-23,Ate (Pariachi),18.0,92.8,2.1,68.8,Mala
+2025-09-24,Ate (Pariachi),17.6,86.8,1.8,64.4,Mala
+2025-09-25,Ate (Pariachi),19.3,86.7,2.3,41.2,Mala
+2025-09-26,Ate (Pariachi),17.9,80.6,1.9,53.9,Mala
+2025-09-27,Ate (Pariachi),19.2,98.2,2.0,71.1,Mala
+2025-09-28,Ate (Pariachi),18.3,86.4,2.7,39.1,Mala
+2025-09-29,Ate (Pariachi),18.2,85.4,1.6,49.2,Mala
+2025-09-30,Ate (Pariachi),18.6,85.9,2.0,52.6,Mala
+2025-10-01,Ate (Pariachi),19.6,84.7,2.2,49.7,Mala
+2025-10-02,Ate (Pariachi),20.3,86.0,3.2,39.9,Mala
+2025-10-03,Ate (Pariachi),19.9,86.5,3.0,38.2,Mala
+2025-10-04,Ate (Pariachi),18.1,86.8,1.8,41.9,Mala
+2025-10-05,Ate (Pariachi),20.0,87.4,3.5,26.3,Mala
+2025-10-06,Ate (Pariachi),18.1,83.0,2.7,38.2,Mala
+2025-10-07,Ate (Pariachi),19.9,82.6,2.8,29.5,Mala
+2025-10-08,Ate (Pariachi),19.4,84.0,2.2,40.4,Mala
+2025-10-09,Ate (Pariachi),18.9,82.9,3.7,29.9,Mala
+2025-10-10,Ate (Pariachi),18.8,75.6,2.1,36.5,Mala
+2025-10-11,Ate (Pariachi),18.5,89.5,2.5,48.2,Mala
+2025-10-12,Ate (Pariachi),19.0,84.1,2.5,32.6,Mala
+2025-10-13,Ate (Pariachi),20.4,74.7,1.4,41.3,Mala
+2025-10-14,Ate (Pariachi),19.0,86.8,2.9,35.0,Mala
+2025-10-15,Ate (Pariachi),19.8,88.1,2.7,44.2,Mala
+2025-10-16,Ate (Pariachi),19.2,81.8,3.0,,
+2025-10-17,Ate (Pariachi),19.0,89.9,1.1,55.1,Mala
+2025-10-18,Ate (Pariachi),18.1,82.5,2.4,,
+2025-10-19,Ate (Pariachi),18.2,80.6,4.1,31.2,Mala
+2025-10-20,Ate (Pariachi),18.7,82.5,1.9,33.7,Mala
+2025-10-21,Ate (Pariachi),18.9,80.0,2.5,28.3,Mala
+2025-10-22,Ate (Pariachi),18.4,84.6,2.8,39.4,Mala
+2025-10-23,Ate (Pariachi),17.9,87.4,2.1,51.1,Mala
+2025-10-24,Ate (Pariachi),19.0,78.5,2.4,38.2,Mala
+2025-10-25,Ate (Pariachi),19.5,83.4,3.5,33.3,Mala
+2025-10-26,Ate (Pariachi),18.8,87.0,3.8,36.4,Mala
+2025-10-27,Ate (Pariachi),18.0,80.3,3.5,26.2,Mala
+2025-10-28,Ate (Pariachi),17.9,82.1,2.9,35.2,Mala
+2025-10-29,Ate (Pariachi),18.5,81.3,2.2,35.9,Mala
+2025-10-30,Ate (Pariachi),20.8,85.2,3.1,30.2,Mala
+2025-10-31,Ate (Pariachi),18.9,81.1,1.0,52.0,Mala
+2025-11-01,Ate (Pariachi),19.0,71.0,2.0,41.4,Mala
+2025-11-02,Ate (Pariachi),20.4,85.2,2.9,33.2,Mala
+2025-11-03,Ate (Pariachi),19.7,82.1,3.1,29.9,Mala
+2025-11-04,Ate (Pariachi),20.8,82.3,2.4,,
+2025-11-05,Ate (Pariachi),19.5,80.3,2.9,29.8,Mala
+2025-11-06,Ate (Pariachi),20.4,82.3,3.1,40.9,Mala
+2025-11-07,Ate (Pariachi),21.4,76.0,3.7,23.4,Moderada
+2025-11-08,Ate (Pariachi),21.2,80.3,2.5,24.8,Moderada
+2025-11-09,Ate (Pariachi),20.3,73.8,3.3,29.1,Mala
+2025-11-10,Ate (Pariachi),19.8,81.2,2.3,35.5,Mala
+2025-11-11,Ate (Pariachi),21.0,79.8,3.7,25.3,Mala
+2025-11-12,Ate (Pariachi),21.2,80.4,3.2,28.1,Mala
+2025-11-13,Ate (Pariachi),20.4,79.5,2.2,41.9,Mala
+2025-11-14,Ate (Pariachi),20.9,82.4,3.6,35.9,Mala
+2025-11-15,Ate (Pariachi),20.1,81.5,2.3,,
+2025-11-16,Ate (Pariachi),19.9,86.5,2.9,29.7,Mala
+2025-11-17,Ate (Pariachi),21.4,71.3,1.5,45.5,Mala
+2025-11-18,Ate (Pariachi),20.4,81.0,1.9,42.1,Mala
+2025-11-19,Ate (Pariachi),22.0,83.3,2.8,30.9,Mala
+2025-11-20,Ate (Pariachi),20.1,71.5,2.9,32.4,Mala
+2025-11-21,Ate (Pariachi),19.1,77.4,2.0,34.8,Mala
+2025-11-22,Ate (Pariachi),20.4,71.7,3.1,28.3,Mala
+2025-11-23,Ate (Pariachi),20.2,70.1,2.1,34.1,Mala
+2025-11-24,Ate (Pariachi),18.2,78.6,2.0,47.8,Mala
+2025-11-25,Ate (Pariachi),19.9,81.6,3.0,43.2,Mala
+2025-11-26,Ate (Pariachi),20.2,81.5,1.8,52.8,Mala
+2025-11-27,Ate (Pariachi),19.8,77.8,2.7,26.3,Mala
+2025-11-28,Ate (Pariachi),20.6,83.9,2.9,,
+2025-11-29,Ate (Pariachi),20.3,83.0,1.6,38.8,Mala
+2025-11-30,Ate (Pariachi),21.1,81.1,2.9,35.8,Mala
+2025-12-01,Ate (Pariachi),22.6,79.6,4.4,22.5,Moderada
+2025-12-02,Ate (Pariachi),21.6,78.7,3.1,27.3,Mala
+2025-12-03,Ate (Pariachi),21.4,86.2,3.0,30.1,Mala
+2025-12-04,Ate (Pariachi),22.9,76.6,2.6,32.5,Mala
+2025-12-05,Ate (Pariachi),21.2,78.4,3.9,27.4,Mala
+2025-12-06,Ate (Pariachi),21.9,75.0,2.6,27.5,Mala
+2025-12-07,Ate (Pariachi),21.9,80.7,1.8,40.6,Mala
+2025-12-08,Ate (Pariachi),21.9,78.5,2.1,44.3,Mala
+2025-12-09,Ate (Pariachi),23.2,,1.9,43.8,Mala
+2025-12-10,Ate (Pariachi),22.5,70.6,2.8,28.1,Mala
+2025-12-11,Ate (Pariachi),22.6,77.7,3.0,35.7,Mala
+2025-12-12,Ate (Pariachi),23.2,65.5,2.6,24.1,Moderada
+2025-12-13,Ate (Pariachi),20.8,77.4,3.5,21.4,Moderada
+2025-12-14,Ate (Pariachi),22.5,73.3,2.4,32.4,Mala
+2025-12-15,Ate (Pariachi),21.8,78.8,1.7,55.8,Mala
+2025-12-16,Ate (Pariachi),22.7,76.3,3.1,21.9,Moderada
+2025-12-17,Ate (Pariachi),23.1,75.7,2.7,27.0,Mala
+2025-12-18,Ate (Pariachi),21.7,79.8,3.0,33.7,Mala
+2025-12-19,Ate (Pariachi),22.2,79.1,2.5,45.4,Mala
+2025-12-20,Ate (Pariachi),20.9,82.0,3.6,,
+2025-12-21,Ate (Pariachi),24.0,81.0,3.4,22.8,Moderada
+2025-12-22,Ate (Pariachi),22.0,76.2,3.0,34.7,Mala
+2025-12-23,Ate (Pariachi),22.3,73.4,3.3,29.1,Mala
+2025-12-24,Ate (Pariachi),22.7,80.0,2.6,27.6,Mala
+2025-12-25,Ate (Pariachi),21.5,70.5,2.9,26.2,Mala
+2025-12-26,Ate (Pariachi),21.8,65.2,2.1,34.9,Mala
+2025-12-27,Ate (Pariachi),21.7,78.4,2.0,44.2,Mala
+2025-12-28,Ate (Pariachi),22.1,78.2,4.2,25.5,Mala
+2025-12-29,Ate (Pariachi),22.0,74.6,2.6,32.6,Mala
+2025-12-30,Ate (Pariachi),22.1,75.4,3.7,24.3,Moderada
+2025-12-31,Ate (Pariachi),24.0,77.4,3.9,24.5,Moderada
+2025-01-01,Jesús María (Campo de Marte),23.7,75.1,2.3,17.4,Moderada
+2025-01-02,Jesús María (Campo de Marte),23.7,78.2,2.0,14.9,Moderada
+2025-01-03,Jesús María (Campo de Marte),21.8,70.9,2.9,16.6,Moderada
+2025-01-04,Jesús María (Campo de Marte),22.9,69.0,2.7,12.4,Buena
+2025-01-05,Jesús María (Campo de Marte),24.6,72.2,2.6,15.4,Moderada
+2025-01-06,Jesús María (Campo de Marte),23.3,80.3,2.9,16.3,Moderada
+2025-01-07,Jesús María (Campo de Marte),23.5,74.8,3.3,10.6,Buena
+2025-01-08,Jesús María (Campo de Marte),23.2,78.7,2.4,16.8,Moderada
+2025-01-09,Jesús María (Campo de Marte),22.4,73.7,2.6,13.0,Moderada
+2025-01-10,Jesús María (Campo de Marte),23.2,73.4,3.2,,
+2025-01-11,Jesús María (Campo de Marte),22.4,75.5,3.6,12.6,Moderada
+2025-01-12,Jesús María (Campo de Marte),22.7,80.0,1.5,19.3,Moderada
+2025-01-13,Jesús María (Campo de Marte),24.5,78.5,2.8,15.9,Moderada
+2025-01-14,Jesús María (Campo de Marte),23.6,70.0,1.8,17.9,Moderada
+2025-01-15,Jesús María (Campo de Marte),22.3,83.2,2.6,13.2,Moderada
+2025-01-16,Jesús María (Campo de Marte),21.9,67.0,2.7,13.3,Moderada
+2025-01-17,Jesús María (Campo de Marte),22.6,,3.5,14.1,Moderada
+2025-01-18,Jesús María (Campo de Marte),21.2,80.5,3.1,15.3,Moderada
+2025-01-19,Jesús María (Campo de Marte),23.7,73.3,4.0,8.3,Buena
+2025-01-20,Jesús María (Campo de Marte),23.5,71.3,2.2,19.5,Moderada
+2025-01-21,Jesús María (Campo de Marte),22.7,81.4,2.9,15.6,Moderada
+2025-01-22,Jesús María (Campo de Marte),24.0,77.1,1.7,17.4,Moderada
+2025-01-23,Jesús María (Campo de Marte),23.3,79.6,1.9,17.8,Moderada
+2025-01-24,Jesús María (Campo de Marte),22.4,76.5,2.0,17.1,Moderada
+2025-01-25,Jesús María (Campo de Marte),22.3,81.1,3.3,13.6,Moderada
+2025-01-26,Jesús María (Campo de Marte),22.6,78.6,2.3,12.6,Moderada
+2025-01-27,Jesús María (Campo de Marte),22.1,75.5,2.1,18.4,Moderada
+2025-01-28,Jesús María (Campo de Marte),23.5,71.7,2.8,13.2,Moderada
+2025-01-29,Jesús María (Campo de Marte),23.2,77.9,1.9,15.8,Moderada
+2025-01-30,Jesús María (Campo de Marte),22.9,82.1,1.5,25.3,Mala
+2025-01-31,Jesús María (Campo de Marte),23.9,77.4,3.1,12.5,Buena
+2025-02-01,Jesús María (Campo de Marte),23.5,70.5,1.4,24.5,Moderada
+2025-02-02,Jesús María (Campo de Marte),22.8,75.2,2.0,14.1,Moderada
+2025-02-03,Jesús María (Campo de Marte),23.5,74.1,3.0,16.3,Moderada
+2025-02-04,Jesús María (Campo de Marte),23.9,78.0,3.7,12.0,Buena
+2025-02-05,Jesús María (Campo de Marte),23.6,81.5,3.6,12.5,Buena
+2025-02-06,Jesús María (Campo de Marte),23.4,82.4,3.1,17.6,Moderada
+2025-02-07,Jesús María (Campo de Marte),23.4,75.5,3.0,15.2,Moderada
+2025-02-08,Jesús María (Campo de Marte),23.6,77.3,2.4,18.5,Moderada
+2025-02-09,Jesús María (Campo de Marte),25.9,69.9,3.0,10.1,Buena
+2025-02-10,Jesús María (Campo de Marte),24.1,77.2,3.3,17.9,Moderada
+2025-02-11,Jesús María (Campo de Marte),23.8,81.5,1.4,34.2,Mala
+2025-02-12,Jesús María (Campo de Marte),23.9,81.3,2.1,18.6,Moderada
+2025-02-13,Jesús María (Campo de Marte),23.7,76.9,3.0,18.8,Moderada
+2025-02-14,Jesús María (Campo de Marte),22.2,80.9,2.8,17.8,Moderada
+2025-02-15,Jesús María (Campo de Marte),22.4,79.0,1.4,28.2,Mala
+2025-02-16,Jesús María (Campo de Marte),22.4,77.2,2.7,17.8,Moderada
+2025-02-17,Jesús María (Campo de Marte),23.5,74.2,2.5,20.8,Moderada
+2025-02-18,Jesús María (Campo de Marte),24.0,75.5,2.7,13.1,Moderada
+2025-02-19,Jesús María (Campo de Marte),23.9,70.0,3.3,13.8,Moderada
+2025-02-20,Jesús María (Campo de Marte),25.5,72.6,2.7,19.5,Moderada
+2025-02-21,Jesús María (Campo de Marte),24.6,74.2,2.9,15.1,Moderada
+2025-02-22,Jesús María (Campo de Marte),23.8,74.2,2.7,11.7,Buena
+2025-02-23,Jesús María (Campo de Marte),23.7,78.8,2.7,11.7,Buena
+2025-02-24,Jesús María (Campo de Marte),24.4,78.5,2.4,17.6,Moderada
+2025-02-25,Jesús María (Campo de Marte),22.4,72.9,2.5,20.9,Moderada
+2025-02-26,Jesús María (Campo de Marte),23.1,79.6,2.5,19.6,Moderada
+2025-02-27,Jesús María (Campo de Marte),23.5,80.5,2.5,14.9,Moderada
+2025-02-28,Jesús María (Campo de Marte),22.5,74.9,2.1,21.3,Moderada
+2025-03-01,Jesús María (Campo de Marte),22.7,87.5,1.7,26.6,Mala
+2025-03-02,Jesús María (Campo de Marte),22.2,76.0,2.8,10.5,Buena
+2025-03-03,Jesús María (Campo de Marte),23.3,85.6,2.4,22.0,Moderada
+2025-03-04,Jesús María (Campo de Marte),23.9,77.3,2.4,13.4,Moderada
+2025-03-05,Jesús María (Campo de Marte),23.6,77.5,2.1,20.8,Moderada
+2025-03-06,Jesús María (Campo de Marte),22.6,75.9,3.1,13.3,Moderada
+2025-03-07,Jesús María (Campo de Marte),23.9,72.4,2.3,23.5,Moderada
+2025-03-08,Jesús María (Campo de Marte),24.0,78.4,2.1,17.3,Moderada
+2025-03-09,Jesús María (Campo de Marte),23.2,78.2,2.6,15.3,Moderada
+2025-03-10,Jesús María (Campo de Marte),22.9,,2.4,20.3,Moderada
+2025-03-11,Jesús María (Campo de Marte),22.0,77.2,2.2,21.0,Moderada
+2025-03-12,Jesús María (Campo de Marte),22.8,83.9,3.0,15.2,Moderada
+2025-03-13,Jesús María (Campo de Marte),23.6,74.9,2.4,19.1,Moderada
+2025-03-14,Jesús María (Campo de Marte),22.7,81.6,2.2,19.5,Moderada
+2025-03-15,Jesús María (Campo de Marte),22.6,75.7,3.4,15.7,Moderada
+2025-03-16,Jesús María (Campo de Marte),24.5,87.1,2.1,19.6,Moderada
+2025-03-17,Jesús María (Campo de Marte),22.2,74.9,2.3,16.4,Moderada
+2025-03-18,Jesús María (Campo de Marte),22.3,77.4,2.0,24.9,Moderada
+2025-03-19,Jesús María (Campo de Marte),22.4,89.2,2.4,23.0,Moderada
+2025-03-20,Jesús María (Campo de Marte),22.1,84.8,3.4,18.6,Moderada
+2025-03-21,Jesús María (Campo de Marte),22.0,78.8,2.0,27.7,Mala
+2025-03-22,Jesús María (Campo de Marte),23.7,78.4,1.2,22.6,Moderada
+2025-03-23,Jesús María (Campo de Marte),23.7,82.9,3.4,11.1,Buena
+2025-03-24,Jesús María (Campo de Marte),23.3,82.1,1.7,24.8,Moderada
+2025-03-25,Jesús María (Campo de Marte),23.3,76.8,1.6,22.9,Moderada
+2025-03-26,Jesús María (Campo de Marte),22.8,77.4,2.4,18.1,Moderada
+2025-03-27,Jesús María (Campo de Marte),23.1,79.8,2.5,18.0,Moderada
+2025-03-28,Jesús María (Campo de Marte),23.2,70.3,3.0,14.9,Moderada
+2025-03-29,Jesús María (Campo de Marte),23.1,81.8,1.5,18.4,Moderada
+2025-03-30,Jesús María (Campo de Marte),23.3,78.0,2.8,13.8,Moderada
+2025-03-31,Jesús María (Campo de Marte),23.6,81.7,3.0,16.8,Moderada
+2025-04-01,Jesús María (Campo de Marte),19.8,84.1,3.2,29.2,Mala
+2025-04-02,Jesús María (Campo de Marte),20.8,83.7,3.0,33.7,Mala
+2025-04-03,Jesús María (Campo de Marte),20.8,80.1,2.9,25.9,Mala
+2025-04-04,Jesús María (Campo de Marte),20.6,82.7,2.8,27.7,Mala
+2025-04-05,Jesús María (Campo de Marte),21.7,80.0,3.4,18.6,Moderada
+2025-04-06,Jesús María (Campo de Marte),21.0,81.0,3.0,17.3,Moderada
+2025-04-07,Jesús María (Campo de Marte),20.5,72.8,2.5,21.4,Moderada
+2025-04-08,Jesús María (Campo de Marte),21.2,,2.1,33.7,Mala
+2025-04-09,Jesús María (Campo de Marte),21.3,83.7,2.8,24.9,Moderada
+2025-04-10,Jesús María (Campo de Marte),21.4,85.2,2.7,23.0,Moderada
+2025-04-11,Jesús María (Campo de Marte),22.0,76.7,3.3,25.3,Mala
+2025-04-12,Jesús María (Campo de Marte),21.7,81.6,2.4,29.9,Mala
+2025-04-13,Jesús María (Campo de Marte),21.2,81.9,3.0,20.0,Moderada
+2025-04-14,Jesús María (Campo de Marte),21.0,76.2,1.9,24.0,Moderada
+2025-04-15,Jesús María (Campo de Marte),22.1,88.2,3.4,20.1,Moderada
+2025-04-16,Jesús María (Campo de Marte),22.1,86.7,2.2,32.6,Mala
+2025-04-17,Jesús María (Campo de Marte),19.9,82.1,1.9,36.8,Mala
+2025-04-18,Jesús María (Campo de Marte),20.3,83.2,3.1,23.5,Moderada
+2025-04-19,Jesús María (Campo de Marte),20.6,72.4,2.3,22.3,Moderada
+2025-04-20,Jesús María (Campo de Marte),20.3,82.8,2.2,23.2,Moderada
+2025-04-21,Jesús María (Campo de Marte),21.1,85.3,2.9,27.4,Mala
+2025-04-22,Jesús María (Campo de Marte),22.0,76.4,2.5,26.2,Mala
+2025-04-23,Jesús María (Campo de Marte),21.1,82.7,2.0,35.6,Mala
+2025-04-24,Jesús María (Campo de Marte),21.9,69.3,3.2,12.5,Buena
+2025-04-25,Jesús María (Campo de Marte),21.0,85.1,2.3,25.5,Mala
+2025-04-26,Jesús María (Campo de Marte),20.6,85.1,1.3,48.9,Mala
+2025-04-27,Jesús María (Campo de Marte),21.5,76.2,2.2,,
+2025-04-28,Jesús María (Campo de Marte),22.2,83.9,1.5,37.2,Mala
+2025-04-29,Jesús María (Campo de Marte),20.8,86.2,1.7,49.7,Mala
+2025-04-30,Jesús María (Campo de Marte),21.5,76.4,2.1,,
+2025-05-01,Jesús María (Campo de Marte),18.5,85.4,1.6,22.6,Moderada
+2025-05-02,Jesús María (Campo de Marte),19.2,77.8,1.8,21.5,Moderada
+2025-05-03,Jesús María (Campo de Marte),18.8,93.0,2.3,26.2,Mala
+2025-05-04,Jesús María (Campo de Marte),18.1,82.4,2.4,17.0,Moderada
+2025-05-05,Jesús María (Campo de Marte),20.2,80.2,2.1,20.9,Moderada
+2025-05-06,Jesús María (Campo de Marte),19.6,82.4,2.1,23.2,Moderada
+2025-05-07,Jesús María (Campo de Marte),18.9,86.9,2.4,23.9,Moderada
+2025-05-08,Jesús María (Campo de Marte),19.2,88.2,2.2,25.2,Mala
+2025-05-09,Jesús María (Campo de Marte),19.6,,1.5,38.3,Mala
+2025-05-10,Jesús María (Campo de Marte),18.0,85.9,3.2,20.7,Moderada
+2025-05-11,Jesús María (Campo de Marte),19.6,82.8,2.3,18.8,Moderada
+2025-05-12,Jesús María (Campo de Marte),18.9,83.8,2.4,20.8,Moderada
+2025-05-13,Jesús María (Campo de Marte),18.9,79.6,2.5,23.0,Moderada
+2025-05-14,Jesús María (Campo de Marte),19.7,88.9,2.4,26.4,Mala
+2025-05-15,Jesús María (Campo de Marte),19.7,84.6,2.0,36.1,Mala
+2025-05-16,Jesús María (Campo de Marte),19.1,82.3,2.6,22.7,Moderada
+2025-05-17,Jesús María (Campo de Marte),18.4,89.5,2.2,21.2,Moderada
+2025-05-18,Jesús María (Campo de Marte),20.5,87.5,1.5,34.1,Mala
+2025-05-19,Jesús María (Campo de Marte),20.0,85.0,3.3,19.6,Moderada
+2025-05-20,Jesús María (Campo de Marte),19.5,82.4,2.6,22.8,Moderada
+2025-05-21,Jesús María (Campo de Marte),19.5,81.8,2.4,22.2,Moderada
+2025-05-22,Jesús María (Campo de Marte),18.4,79.1,2.6,,
+2025-05-23,Jesús María (Campo de Marte),19.7,83.1,3.1,18.1,Moderada
+2025-05-24,Jesús María (Campo de Marte),20.0,83.4,2.4,23.5,Moderada
+2025-05-25,Jesús María (Campo de Marte),19.1,89.0,1.7,27.4,Mala
+2025-05-26,Jesús María (Campo de Marte),20.2,87.6,3.4,17.1,Moderada
+2025-05-27,Jesús María (Campo de Marte),18.4,81.0,2.7,22.8,Moderada
+2025-05-28,Jesús María (Campo de Marte),19.6,80.5,2.8,16.7,Moderada
+2025-05-29,Jesús María (Campo de Marte),20.4,96.4,2.5,28.2,Mala
+2025-05-30,Jesús María (Campo de Marte),19.1,77.8,1.9,20.4,Moderada
+2025-05-31,Jesús María (Campo de Marte),18.3,91.9,2.5,25.9,Mala
+2025-06-01,Jesús María (Campo de Marte),17.8,87.3,2.8,14.6,Moderada
+2025-06-02,Jesús María (Campo de Marte),18.4,87.2,2.0,16.7,Moderada
+2025-06-03,Jesús María (Campo de Marte),16.4,87.0,2.2,16.8,Moderada
+2025-06-04,Jesús María (Campo de Marte),18.0,88.2,0.9,29.7,Mala
+2025-06-05,Jesús María (Campo de Marte),18.3,89.5,1.5,,
+2025-06-06,Jesús María (Campo de Marte),18.8,91.1,2.1,19.2,Moderada
+2025-06-07,Jesús María (Campo de Marte),17.5,89.9,2.3,20.6,Moderada
+2025-06-08,Jesús María (Campo de Marte),18.1,91.3,2.3,19.6,Moderada
+2025-06-09,Jesús María (Campo de Marte),18.7,84.8,1.1,35.1,Mala
+2025-06-10,Jesús María (Campo de Marte),18.2,81.1,1.8,22.7,Moderada
+2025-06-11,Jesús María (Campo de Marte),17.8,86.0,3.0,13.7,Moderada
+2025-06-12,Jesús María (Campo de Marte),17.4,88.8,2.4,20.8,Moderada
+2025-06-13,Jesús María (Campo de Marte),18.7,88.8,2.5,17.6,Moderada
+2025-06-14,Jesús María (Campo de Marte),18.1,88.4,2.3,20.2,Moderada
+2025-06-15,Jesús María (Campo de Marte),18.4,88.2,1.7,19.6,Moderada
+2025-06-16,Jesús María (Campo de Marte),18.0,88.8,3.5,14.0,Moderada
+2025-06-17,Jesús María (Campo de Marte),18.3,92.3,2.3,29.3,Mala
+2025-06-18,Jesús María (Campo de Marte),17.7,89.3,1.7,22.5,Moderada
+2025-06-19,Jesús María (Campo de Marte),18.2,91.4,2.4,23.9,Moderada
+2025-06-20,Jesús María (Campo de Marte),17.9,86.7,3.8,14.9,Moderada
+2025-06-21,Jesús María (Campo de Marte),17.4,85.2,1.6,24.8,Moderada
+2025-06-22,Jesús María (Campo de Marte),17.7,88.5,2.2,19.4,Moderada
+2025-06-23,Jesús María (Campo de Marte),17.3,83.7,2.3,20.1,Moderada
+2025-06-24,Jesús María (Campo de Marte),18.3,84.8,2.6,15.2,Moderada
+2025-06-25,Jesús María (Campo de Marte),17.6,,3.0,17.4,Moderada
+2025-06-26,Jesús María (Campo de Marte),18.5,93.0,3.9,11.6,Buena
+2025-06-27,Jesús María (Campo de Marte),17.4,85.5,1.7,19.4,Moderada
+2025-06-28,Jesús María (Campo de Marte),17.8,83.1,2.4,16.5,Moderada
+2025-06-29,Jesús María (Campo de Marte),18.4,90.0,2.6,14.9,Moderada
+2025-06-30,Jesús María (Campo de Marte),19.7,88.9,1.1,,
+2025-07-01,Jesús María (Campo de Marte),15.9,89.1,2.1,,
+2025-07-02,Jesús María (Campo de Marte),18.9,91.2,2.6,15.6,Moderada
+2025-07-03,Jesús María (Campo de Marte),16.5,,2.3,,
+2025-07-04,Jesús María (Campo de Marte),17.2,89.1,2.1,18.7,Moderada
+2025-07-05,Jesús María (Campo de Marte),16.9,88.3,2.3,20.4,Moderada
+2025-07-06,Jesús María (Campo de Marte),18.2,87.8,1.9,19.1,Moderada
+2025-07-07,Jesús María (Campo de Marte),17.8,87.3,2.7,20.1,Moderada
+2025-07-08,Jesús María (Campo de Marte),18.3,96.1,1.7,25.6,Mala
+2025-07-09,Jesús María (Campo de Marte),17.3,88.6,1.8,18.1,Moderada
+2025-07-10,Jesús María (Campo de Marte),17.4,85.9,2.3,16.9,Moderada
+2025-07-11,Jesús María (Campo de Marte),16.4,89.9,2.3,22.5,Moderada
+2025-07-12,Jesús María (Campo de Marte),19.0,90.1,2.5,14.4,Moderada
+2025-07-13,Jesús María (Campo de Marte),16.3,95.3,1.6,19.8,Moderada
+2025-07-14,Jesús María (Campo de Marte),17.3,88.6,1.7,22.9,Moderada
+2025-07-15,Jesús María (Campo de Marte),18.3,85.8,1.4,28.8,Mala
+2025-07-16,Jesús María (Campo de Marte),17.7,86.5,1.3,24.2,Moderada
+2025-07-17,Jesús María (Campo de Marte),17.3,93.7,1.6,26.2,Mala
+2025-07-18,Jesús María (Campo de Marte),17.8,79.5,2.8,12.4,Buena
+2025-07-19,Jesús María (Campo de Marte),17.6,90.0,2.9,17.7,Moderada
+2025-07-20,Jesús María (Campo de Marte),15.4,85.9,2.3,16.5,Moderada
+2025-07-21,Jesús María (Campo de Marte),17.7,92.2,2.6,18.6,Moderada
+2025-07-22,Jesús María (Campo de Marte),15.8,87.2,2.4,16.4,Moderada
+2025-07-23,Jesús María (Campo de Marte),17.8,92.6,2.3,13.0,Moderada
+2025-07-24,Jesús María (Campo de Marte),16.3,96.5,1.9,19.1,Moderada
+2025-07-25,Jesús María (Campo de Marte),18.3,89.1,2.9,17.5,Moderada
+2025-07-26,Jesús María (Campo de Marte),17.7,90.5,2.6,24.2,Moderada
+2025-07-27,Jesús María (Campo de Marte),18.1,82.7,2.5,16.9,Moderada
+2025-07-28,Jesús María (Campo de Marte),18.3,87.3,2.9,18.7,Moderada
+2025-07-29,Jesús María (Campo de Marte),19.4,86.0,1.9,19.0,Moderada
+2025-07-30,Jesús María (Campo de Marte),16.9,85.4,0.5,42.2,Mala
+2025-07-31,Jesús María (Campo de Marte),17.6,87.0,3.4,15.2,Moderada
+2025-08-01,Jesús María (Campo de Marte),18.0,91.0,2.8,18.9,Moderada
+2025-08-02,Jesús María (Campo de Marte),18.1,90.2,2.6,18.3,Moderada
+2025-08-03,Jesús María (Campo de Marte),16.8,,3.6,13.2,Moderada
+2025-08-04,Jesús María (Campo de Marte),17.3,95.0,3.0,18.9,Moderada
+2025-08-05,Jesús María (Campo de Marte),15.1,92.1,1.0,47.3,Mala
+2025-08-06,Jesús María (Campo de Marte),17.1,94.0,1.8,20.3,Moderada
+2025-08-07,Jesús María (Campo de Marte),17.2,89.9,2.0,22.6,Moderada
+2025-08-08,Jesús María (Campo de Marte),19.2,93.3,2.9,19.9,Moderada
+2025-08-09,Jesús María (Campo de Marte),18.2,89.2,1.1,28.3,Mala
+2025-08-10,Jesús María (Campo de Marte),17.6,86.1,2.2,15.1,Moderada
+2025-08-11,Jesús María (Campo de Marte),18.2,93.0,2.7,20.8,Moderada
+2025-08-12,Jesús María (Campo de Marte),17.0,90.8,1.6,18.9,Moderada
+2025-08-13,Jesús María (Campo de Marte),17.1,91.3,3.0,22.6,Moderada
+2025-08-14,Jesús María (Campo de Marte),18.3,86.0,2.1,21.3,Moderada
+2025-08-15,Jesús María (Campo de Marte),19.0,95.9,3.0,17.1,Moderada
+2025-08-16,Jesús María (Campo de Marte),16.3,93.2,1.6,24.3,Moderada
+2025-08-17,Jesús María (Campo de Marte),16.9,96.4,2.1,14.2,Moderada
+2025-08-18,Jesús María (Campo de Marte),17.4,87.2,2.3,19.2,Moderada
+2025-08-19,Jesús María (Campo de Marte),16.8,93.2,1.4,27.4,Mala
+2025-08-20,Jesús María (Campo de Marte),17.5,87.5,1.3,30.0,Mala
+2025-08-21,Jesús María (Campo de Marte),17.9,89.8,1.1,34.3,Mala
+2025-08-22,Jesús María (Campo de Marte),15.7,91.2,1.8,21.6,Moderada
+2025-08-23,Jesús María (Campo de Marte),16.6,89.3,1.9,23.5,Moderada
+2025-08-24,Jesús María (Campo de Marte),16.6,93.9,2.5,16.3,Moderada
+2025-08-25,Jesús María (Campo de Marte),16.3,83.4,2.5,17.3,Moderada
+2025-08-26,Jesús María (Campo de Marte),15.1,87.9,1.8,31.5,Mala
+2025-08-27,Jesús María (Campo de Marte),15.6,84.2,3.0,20.7,Moderada
+2025-08-28,Jesús María (Campo de Marte),16.4,87.5,2.7,13.1,Moderada
+2025-08-29,Jesús María (Campo de Marte),15.5,88.9,3.2,16.2,Moderada
+2025-08-30,Jesús María (Campo de Marte),17.1,94.5,3.6,14.5,Moderada
+2025-08-31,Jesús María (Campo de Marte),17.0,97.3,1.4,30.9,Mala
+2025-09-01,Jesús María (Campo de Marte),16.3,90.4,2.3,14.3,Moderada
+2025-09-02,Jesús María (Campo de Marte),16.3,91.1,3.0,13.8,Moderada
+2025-09-03,Jesús María (Campo de Marte),17.2,92.3,1.8,21.0,Moderada
+2025-09-04,Jesús María (Campo de Marte),17.8,100.0,2.2,17.2,Moderada
+2025-09-05,Jesús María (Campo de Marte),17.7,93.3,2.1,16.3,Moderada
+2025-09-06,Jesús María (Campo de Marte),17.5,86.7,2.2,14.5,Moderada
+2025-09-07,Jesús María (Campo de Marte),17.9,87.6,1.3,13.4,Moderada
+2025-09-08,Jesús María (Campo de Marte),16.1,84.7,2.3,12.5,Buena
+2025-09-09,Jesús María (Campo de Marte),16.5,86.9,2.1,19.5,Moderada
+2025-09-10,Jesús María (Campo de Marte),17.6,90.1,2.1,15.3,Moderada
+2025-09-11,Jesús María (Campo de Marte),17.4,92.3,1.9,,
+2025-09-12,Jesús María (Campo de Marte),15.5,90.8,2.9,14.1,Moderada
+2025-09-13,Jesús María (Campo de Marte),18.6,86.5,2.5,12.5,Buena
+2025-09-14,Jesús María (Campo de Marte),17.0,89.5,2.5,14.6,Moderada
+2025-09-15,Jesús María (Campo de Marte),18.2,90.0,2.9,12.0,Buena
+2025-09-16,Jesús María (Campo de Marte),17.7,87.0,3.1,17.4,Moderada
+2025-09-17,Jesús María (Campo de Marte),17.0,81.2,2.1,17.6,Moderada
+2025-09-18,Jesús María (Campo de Marte),17.5,91.0,3.0,14.5,Moderada
+2025-09-19,Jesús María (Campo de Marte),18.1,93.7,3.3,13.7,Moderada
+2025-09-20,Jesús María (Campo de Marte),17.8,88.8,2.0,19.6,Moderada
+2025-09-21,Jesús María (Campo de Marte),17.3,93.2,2.5,12.3,Buena
+2025-09-22,Jesús María (Campo de Marte),17.1,95.7,2.7,12.0,Buena
+2025-09-23,Jesús María (Campo de Marte),16.9,97.1,2.3,13.5,Moderada
+2025-09-24,Jesús María (Campo de Marte),18.6,92.7,2.4,14.6,Moderada
+2025-09-25,Jesús María (Campo de Marte),18.0,87.8,3.1,13.5,Moderada
+2025-09-26,Jesús María (Campo de Marte),17.3,90.6,2.3,18.6,Moderada
+2025-09-27,Jesús María (Campo de Marte),16.4,83.5,2.8,13.3,Moderada
+2025-09-28,Jesús María (Campo de Marte),17.5,91.6,2.2,15.7,Moderada
+2025-09-29,Jesús María (Campo de Marte),17.1,88.1,2.2,21.3,Moderada
+2025-09-30,Jesús María (Campo de Marte),15.7,92.0,1.4,22.5,Moderada
+2025-10-01,Jesús María (Campo de Marte),17.7,78.7,2.8,14.2,Moderada
+2025-10-02,Jesús María (Campo de Marte),16.3,90.4,3.5,20.8,Moderada
+2025-10-03,Jesús María (Campo de Marte),18.3,87.2,3.4,19.5,Moderada
+2025-10-04,Jesús María (Campo de Marte),18.9,83.2,2.7,,
+2025-10-05,Jesús María (Campo de Marte),16.6,88.9,4.0,14.0,Moderada
+2025-10-06,Jesús María (Campo de Marte),19.2,87.7,2.6,18.7,Moderada
+2025-10-07,Jesús María (Campo de Marte),17.3,83.1,3.4,18.1,Moderada
+2025-10-08,Jesús María (Campo de Marte),17.2,90.9,2.5,20.7,Moderada
+2025-10-09,Jesús María (Campo de Marte),18.4,91.0,2.6,22.9,Moderada
+2025-10-10,Jesús María (Campo de Marte),18.2,89.5,2.1,29.0,Mala
+2025-10-11,Jesús María (Campo de Marte),18.4,89.9,1.6,20.0,Moderada
+2025-10-12,Jesús María (Campo de Marte),19.0,88.1,1.5,24.9,Moderada
+2025-10-13,Jesús María (Campo de Marte),17.6,92.6,2.5,20.5,Moderada
+2025-10-14,Jesús María (Campo de Marte),18.9,83.4,2.0,18.7,Moderada
+2025-10-15,Jesús María (Campo de Marte),18.7,81.7,1.6,24.5,Moderada
+2025-10-16,Jesús María (Campo de Marte),17.5,85.4,1.5,,
+2025-10-17,Jesús María (Campo de Marte),18.0,90.7,2.1,27.3,Mala
+2025-10-18,Jesús María (Campo de Marte),17.5,84.3,3.5,14.0,Moderada
+2025-10-19,Jesús María (Campo de Marte),17.6,86.4,3.4,16.2,Moderada
+2025-10-20,Jesús María (Campo de Marte),17.3,86.8,2.7,15.5,Moderada
+2025-10-21,Jesús María (Campo de Marte),18.0,87.0,3.3,18.7,Moderada
+2025-10-22,Jesús María (Campo de Marte),17.7,86.1,3.0,15.0,Moderada
+2025-10-23,Jesús María (Campo de Marte),18.5,86.6,2.0,17.7,Moderada
+2025-10-24,Jesús María (Campo de Marte),19.2,86.4,3.6,13.1,Moderada
+2025-10-25,Jesús María (Campo de Marte),18.2,96.6,2.0,16.8,Moderada
+2025-10-26,Jesús María (Campo de Marte),19.0,83.7,2.6,12.9,Moderada
+2025-10-27,Jesús María (Campo de Marte),18.2,83.2,2.5,18.4,Moderada
+2025-10-28,Jesús María (Campo de Marte),17.2,84.2,2.4,14.9,Moderada
+2025-10-29,Jesús María (Campo de Marte),17.7,87.5,2.4,18.5,Moderada
+2025-10-30,Jesús María (Campo de Marte),18.0,84.4,3.0,19.5,Moderada
+2025-10-31,Jesús María (Campo de Marte),17.6,88.9,2.5,20.4,Moderada
+2025-11-01,Jesús María (Campo de Marte),20.7,85.0,1.6,22.8,Moderada
+2025-11-02,Jesús María (Campo de Marte),20.4,82.1,3.3,11.1,Buena
+2025-11-03,Jesús María (Campo de Marte),18.2,83.6,1.6,,
+2025-11-04,Jesús María (Campo de Marte),20.4,75.4,1.9,15.3,Moderada
+2025-11-05,Jesús María (Campo de Marte),19.3,81.5,3.5,16.4,Moderada
+2025-11-06,Jesús María (Campo de Marte),19.8,83.6,2.9,14.2,Moderada
+2025-11-07,Jesús María (Campo de Marte),20.1,78.6,3.2,16.8,Moderada
+2025-11-08,Jesús María (Campo de Marte),19.6,82.3,2.9,9.7,Buena
+2025-11-09,Jesús María (Campo de Marte),19.6,82.5,2.7,16.0,Moderada
+2025-11-10,Jesús María (Campo de Marte),19.3,78.4,2.6,16.4,Moderada
+2025-11-11,Jesús María (Campo de Marte),19.5,83.6,3.3,12.9,Moderada
+2025-11-12,Jesús María (Campo de Marte),19.5,88.2,1.7,25.2,Mala
+2025-11-13,Jesús María (Campo de Marte),18.9,81.5,2.2,18.9,Moderada
+2025-11-14,Jesús María (Campo de Marte),20.9,77.9,2.0,14.9,Moderada
+2025-11-15,Jesús María (Campo de Marte),20.8,81.2,2.7,14.0,Moderada
+2025-11-16,Jesús María (Campo de Marte),18.6,82.1,4.2,13.9,Moderada
+2025-11-17,Jesús María (Campo de Marte),18.7,85.6,2.2,15.7,Moderada
+2025-11-18,Jesús María (Campo de Marte),20.2,87.6,3.3,14.6,Moderada
+2025-11-19,Jesús María (Campo de Marte),19.3,86.0,2.9,16.1,Moderada
+2025-11-20,Jesús María (Campo de Marte),18.1,83.5,3.3,13.1,Moderada
+2025-11-21,Jesús María (Campo de Marte),19.9,84.3,3.2,,
+2025-11-22,Jesús María (Campo de Marte),18.8,76.5,2.4,18.0,Moderada
+2025-11-23,Jesús María (Campo de Marte),19.0,80.2,1.6,,
+2025-11-24,Jesús María (Campo de Marte),20.1,86.1,3.3,17.0,Moderada
+2025-11-25,Jesús María (Campo de Marte),19.2,82.3,2.4,,
+2025-11-26,Jesús María (Campo de Marte),19.8,81.1,3.0,13.3,Moderada
+2025-11-27,Jesús María (Campo de Marte),20.6,80.4,3.0,17.4,Moderada
+2025-11-28,Jesús María (Campo de Marte),19.7,83.4,2.7,16.8,Moderada
+2025-11-29,Jesús María (Campo de Marte),18.9,81.2,3.6,13.0,Moderada
+2025-11-30,Jesús María (Campo de Marte),18.8,80.9,3.4,,
+2025-12-01,Jesús María (Campo de Marte),21.6,79.0,3.1,13.4,Moderada
+2025-12-02,Jesús María (Campo de Marte),21.0,83.9,3.3,13.5,Moderada
+2025-12-03,Jesús María (Campo de Marte),20.5,80.4,3.8,10.4,Buena
+2025-12-04,Jesús María (Campo de Marte),21.4,74.5,2.4,,
+2025-12-05,Jesús María (Campo de Marte),20.9,77.9,2.8,14.6,Moderada
+2025-12-06,Jesús María (Campo de Marte),20.0,83.1,3.3,17.0,Moderada
+2025-12-07,Jesús María (Campo de Marte),20.0,81.2,3.2,11.5,Buena
+2025-12-08,Jesús María (Campo de Marte),21.2,79.5,3.9,17.6,Moderada
+2025-12-09,Jesús María (Campo de Marte),19.9,90.0,2.3,25.6,Mala
+2025-12-10,Jesús María (Campo de Marte),22.0,76.0,3.1,13.8,Moderada
+2025-12-11,Jesús María (Campo de Marte),21.6,80.9,3.5,14.3,Moderada
+2025-12-12,Jesús María (Campo de Marte),21.1,84.4,3.1,18.1,Moderada
+2025-12-13,Jesús María (Campo de Marte),20.7,75.8,2.5,14.2,Moderada
+2025-12-14,Jesús María (Campo de Marte),21.8,83.9,2.7,18.1,Moderada
+2025-12-15,Jesús María (Campo de Marte),22.3,81.0,2.3,22.7,Moderada
+2025-12-16,Jesús María (Campo de Marte),21.2,80.5,2.6,15.0,Moderada
+2025-12-17,Jesús María (Campo de Marte),20.0,82.5,2.3,30.8,Mala
+2025-12-18,Jesús María (Campo de Marte),20.3,75.0,3.1,18.2,Moderada
+2025-12-19,Jesús María (Campo de Marte),21.3,82.3,1.7,20.5,Moderada
+2025-12-20,Jesús María (Campo de Marte),20.3,72.4,2.9,9.7,Buena
+2025-12-21,Jesús María (Campo de Marte),20.1,77.9,2.3,16.4,Moderada
+2025-12-22,Jesús María (Campo de Marte),21.4,83.6,3.3,18.4,Moderada
+2025-12-23,Jesús María (Campo de Marte),21.2,81.2,3.1,,
+2025-12-24,Jesús María (Campo de Marte),20.9,78.7,2.3,19.2,Moderada
+2025-12-25,Jesús María (Campo de Marte),21.1,77.3,2.4,14.3,Moderada
+2025-12-26,Jesús María (Campo de Marte),22.0,80.3,2.3,20.3,Moderada
+2025-12-27,Jesús María (Campo de Marte),20.8,74.4,3.4,11.5,Buena
+2025-12-28,Jesús María (Campo de Marte),20.9,80.2,3.5,12.3,Buena
+2025-12-29,Jesús María (Campo de Marte),20.2,82.2,2.5,24.4,Moderada
+2025-12-30,Jesús María (Campo de Marte),21.2,71.1,3.0,18.0,Moderada
+2025-12-31,Jesús María (Campo de Marte),22.5,87.3,2.2,23.0,Moderada
+2025-01-01,Villa María del Triunfo,22.3,78.9,2.0,11.7,Buena
+2025-01-02,Villa María del Triunfo,22.4,81.6,3.3,10.5,Buena
+2025-01-03,Villa María del Triunfo,21.8,76.8,2.4,13.2,Moderada
+2025-01-04,Villa María del Triunfo,23.8,82.2,2.3,,
+2025-01-05,Villa María del Triunfo,21.5,83.7,2.6,9.3,Buena
+2025-01-06,Villa María del Triunfo,24.2,83.1,2.8,10.2,Buena
+2025-01-07,Villa María del Triunfo,22.8,78.9,3.8,9.3,Buena
+2025-01-08,Villa María del Triunfo,23.5,82.7,2.1,14.4,Moderada
+2025-01-09,Villa María del Triunfo,22.7,67.9,1.5,10.9,Buena
+2025-01-10,Villa María del Triunfo,23.3,78.5,2.9,13.4,Moderada
+2025-01-11,Villa María del Triunfo,21.9,77.9,3.0,8.5,Buena
+2025-01-12,Villa María del Triunfo,22.9,71.6,3.6,6.1,Buena
+2025-01-13,Villa María del Triunfo,24.5,77.9,3.4,8.6,Buena
+2025-01-14,Villa María del Triunfo,22.9,75.7,2.9,,
+2025-01-15,Villa María del Triunfo,22.3,77.5,2.4,16.0,Moderada
+2025-01-16,Villa María del Triunfo,22.8,84.2,2.7,12.0,Buena
+2025-01-17,Villa María del Triunfo,21.8,76.2,2.9,12.8,Moderada
+2025-01-18,Villa María del Triunfo,23.1,83.5,3.2,12.2,Buena
+2025-01-19,Villa María del Triunfo,22.9,87.6,2.5,9.5,Buena
+2025-01-20,Villa María del Triunfo,21.9,87.3,3.3,10.4,Buena
+2025-01-21,Villa María del Triunfo,23.9,80.8,4.0,6.7,Buena
+2025-01-22,Villa María del Triunfo,22.7,76.1,1.6,16.4,Moderada
+2025-01-23,Villa María del Triunfo,22.7,81.0,4.2,8.0,Buena
+2025-01-24,Villa María del Triunfo,22.6,78.5,3.4,8.6,Buena
+2025-01-25,Villa María del Triunfo,22.4,82.2,3.0,7.3,Buena
+2025-01-26,Villa María del Triunfo,21.9,84.0,3.0,8.3,Buena
+2025-01-27,Villa María del Triunfo,22.8,78.1,3.2,7.7,Buena
+2025-01-28,Villa María del Triunfo,22.2,79.1,2.7,11.8,Buena
+2025-01-29,Villa María del Triunfo,21.9,79.4,3.5,10.3,Buena
+2025-01-30,Villa María del Triunfo,23.0,77.6,2.3,11.4,Buena
+2025-01-31,Villa María del Triunfo,23.9,77.5,2.3,10.5,Buena
+2025-02-01,Villa María del Triunfo,23.8,75.5,3.1,12.9,Moderada
+2025-02-02,Villa María del Triunfo,24.3,82.7,3.4,9.8,Buena
+2025-02-03,Villa María del Triunfo,22.9,76.7,2.5,12.8,Moderada
+2025-02-04,Villa María del Triunfo,23.2,75.1,2.4,14.4,Moderada
+2025-02-05,Villa María del Triunfo,24.5,77.8,4.3,10.9,Buena
+2025-02-06,Villa María del Triunfo,23.4,77.0,3.0,14.6,Moderada
+2025-02-07,Villa María del Triunfo,25.3,73.6,3.3,11.8,Buena
+2025-02-08,Villa María del Triunfo,22.3,80.1,3.6,10.8,Buena
+2025-02-09,Villa María del Triunfo,23.6,70.1,2.0,15.1,Moderada
+2025-02-10,Villa María del Triunfo,23.2,72.6,2.9,11.9,Buena
+2025-02-11,Villa María del Triunfo,23.2,80.0,2.1,15.3,Moderada
+2025-02-12,Villa María del Triunfo,23.7,80.9,3.5,11.6,Buena
+2025-02-13,Villa María del Triunfo,24.3,73.9,3.9,9.0,Buena
+2025-02-14,Villa María del Triunfo,24.7,74.4,4.0,11.5,Buena
+2025-02-15,Villa María del Triunfo,22.8,74.9,3.3,13.8,Moderada
+2025-02-16,Villa María del Triunfo,23.5,77.2,3.3,11.1,Buena
+2025-02-17,Villa María del Triunfo,22.6,73.7,2.9,16.0,Moderada
+2025-02-18,Villa María del Triunfo,24.9,80.1,3.0,15.2,Moderada
+2025-02-19,Villa María del Triunfo,23.1,76.4,2.3,13.1,Moderada
+2025-02-20,Villa María del Triunfo,23.9,77.7,3.2,14.0,Moderada
+2025-02-21,Villa María del Triunfo,23.8,79.2,2.8,,
+2025-02-22,Villa María del Triunfo,23.0,78.5,3.2,11.3,Buena
+2025-02-23,Villa María del Triunfo,23.6,74.5,2.5,10.4,Buena
+2025-02-24,Villa María del Triunfo,24.6,81.3,3.1,18.2,Moderada
+2025-02-25,Villa María del Triunfo,23.4,89.1,2.7,17.8,Moderada
+2025-02-26,Villa María del Triunfo,23.3,78.5,3.3,12.9,Moderada
+2025-02-27,Villa María del Triunfo,25.0,78.0,3.0,11.5,Buena
+2025-02-28,Villa María del Triunfo,23.9,76.5,2.4,13.3,Moderada
+2025-03-01,Villa María del Triunfo,25.2,76.9,1.8,17.3,Moderada
+2025-03-02,Villa María del Triunfo,23.1,80.2,3.0,16.1,Moderada
+2025-03-03,Villa María del Triunfo,22.6,79.4,2.2,19.0,Moderada
+2025-03-04,Villa María del Triunfo,22.4,73.2,3.3,16.4,Moderada
+2025-03-05,Villa María del Triunfo,23.9,78.2,3.2,12.1,Buena
+2025-03-06,Villa María del Triunfo,23.8,78.7,3.1,17.1,Moderada
+2025-03-07,Villa María del Triunfo,22.3,72.0,2.3,19.9,Moderada
+2025-03-08,Villa María del Triunfo,23.7,72.5,2.1,15.5,Moderada
+2025-03-09,Villa María del Triunfo,22.8,72.6,1.8,15.5,Moderada
+2025-03-10,Villa María del Triunfo,23.2,73.3,2.6,19.5,Moderada
+2025-03-11,Villa María del Triunfo,22.1,77.2,3.3,15.0,Moderada
+2025-03-12,Villa María del Triunfo,22.6,82.7,2.5,23.6,Moderada
+2025-03-13,Villa María del Triunfo,23.4,76.6,3.0,16.9,Moderada
+2025-03-14,Villa María del Triunfo,23.9,75.8,2.7,16.5,Moderada
+2025-03-15,Villa María del Triunfo,23.7,73.9,3.3,14.4,Moderada
+2025-03-16,Villa María del Triunfo,22.0,82.8,4.0,15.2,Moderada
+2025-03-17,Villa María del Triunfo,24.2,78.3,1.7,17.2,Moderada
+2025-03-18,Villa María del Triunfo,23.3,75.6,2.2,19.3,Moderada
+2025-03-19,Villa María del Triunfo,23.6,72.2,2.4,21.3,Moderada
+2025-03-20,Villa María del Triunfo,22.2,81.5,2.4,22.2,Moderada
+2025-03-21,Villa María del Triunfo,24.0,81.0,3.2,13.6,Moderada
+2025-03-22,Villa María del Triunfo,24.0,74.6,2.9,15.3,Moderada
+2025-03-23,Villa María del Triunfo,23.5,79.3,2.2,14.0,Moderada
+2025-03-24,Villa María del Triunfo,23.8,78.7,3.4,15.2,Moderada
+2025-03-25,Villa María del Triunfo,22.0,81.9,2.5,21.5,Moderada
+2025-03-26,Villa María del Triunfo,22.6,84.6,2.2,21.4,Moderada
+2025-03-27,Villa María del Triunfo,23.2,73.6,2.9,20.1,Moderada
+2025-03-28,Villa María del Triunfo,22.7,79.6,1.1,32.1,Mala
+2025-03-29,Villa María del Triunfo,22.8,74.7,3.3,13.2,Moderada
+2025-03-30,Villa María del Triunfo,23.0,76.5,1.5,17.4,Moderada
+2025-03-31,Villa María del Triunfo,23.9,69.6,2.2,15.9,Moderada
+2025-04-01,Villa María del Triunfo,22.9,84.1,2.2,,
+2025-04-02,Villa María del Triunfo,20.9,85.0,1.7,23.9,Moderada
+2025-04-03,Villa María del Triunfo,21.2,76.9,2.4,15.2,Moderada
+2025-04-04,Villa María del Triunfo,21.1,,2.2,18.7,Moderada
+2025-04-05,Villa María del Triunfo,21.9,80.8,2.2,14.9,Moderada
+2025-04-06,Villa María del Triunfo,21.9,89.2,3.1,14.4,Moderada
+2025-04-07,Villa María del Triunfo,24.0,83.1,2.8,14.8,Moderada
+2025-04-08,Villa María del Triunfo,20.7,79.2,2.2,17.7,Moderada
+2025-04-09,Villa María del Triunfo,21.4,81.6,3.2,14.9,Moderada
+2025-04-10,Villa María del Triunfo,21.4,78.3,3.2,14.0,Moderada
+2025-04-11,Villa María del Triunfo,20.2,79.7,2.6,16.7,Moderada
+2025-04-12,Villa María del Triunfo,22.2,,2.9,12.9,Moderada
+2025-04-13,Villa María del Triunfo,21.0,80.0,2.5,,
+2025-04-14,Villa María del Triunfo,20.0,79.4,2.5,14.5,Moderada
+2025-04-15,Villa María del Triunfo,21.3,83.0,1.9,14.5,Moderada
+2025-04-16,Villa María del Triunfo,21.2,84.1,3.5,14.4,Moderada
+2025-04-17,Villa María del Triunfo,20.3,80.1,2.7,15.1,Moderada
+2025-04-18,Villa María del Triunfo,21.9,77.3,2.5,14.7,Moderada
+2025-04-19,Villa María del Triunfo,22.2,77.8,2.3,9.1,Buena
+2025-04-20,Villa María del Triunfo,21.0,78.9,1.9,,
+2025-04-21,Villa María del Triunfo,21.5,72.0,2.6,10.9,Buena
+2025-04-22,Villa María del Triunfo,21.9,75.9,2.5,13.0,Moderada
+2025-04-23,Villa María del Triunfo,21.7,81.5,2.3,12.3,Buena
+2025-04-24,Villa María del Triunfo,20.3,78.7,2.5,13.6,Moderada
+2025-04-25,Villa María del Triunfo,22.0,79.9,1.9,16.2,Moderada
+2025-04-26,Villa María del Triunfo,21.7,82.3,3.6,10.2,Buena
+2025-04-27,Villa María del Triunfo,21.4,82.7,2.5,12.1,Buena
+2025-04-28,Villa María del Triunfo,20.3,79.0,1.9,13.8,Moderada
+2025-04-29,Villa María del Triunfo,20.9,76.8,2.9,14.4,Moderada
+2025-04-30,Villa María del Triunfo,20.8,80.0,1.4,19.8,Moderada
+2025-05-01,Villa María del Triunfo,19.8,88.3,1.9,19.6,Moderada
+2025-05-02,Villa María del Triunfo,18.3,80.0,2.7,15.9,Moderada
+2025-05-03,Villa María del Triunfo,19.9,84.8,1.0,16.1,Moderada
+2025-05-04,Villa María del Triunfo,19.6,83.6,1.6,14.6,Moderada
+2025-05-05,Villa María del Triunfo,19.6,88.8,2.4,17.7,Moderada
+2025-05-06,Villa María del Triunfo,19.5,84.5,2.9,10.5,Buena
+2025-05-07,Villa María del Triunfo,21.8,86.5,2.5,13.9,Moderada
+2025-05-08,Villa María del Triunfo,21.0,88.2,1.3,,
+2025-05-09,Villa María del Triunfo,19.2,85.4,1.5,20.0,Moderada
+2025-05-10,Villa María del Triunfo,19.0,85.4,2.1,18.9,Moderada
+2025-05-11,Villa María del Triunfo,21.1,85.2,2.3,10.8,Buena
+2025-05-12,Villa María del Triunfo,20.4,83.7,2.0,16.9,Moderada
+2025-05-13,Villa María del Triunfo,19.1,84.8,1.4,22.0,Moderada
+2025-05-14,Villa María del Triunfo,21.1,87.9,3.2,10.3,Buena
+2025-05-15,Villa María del Triunfo,19.7,81.2,2.2,15.6,Moderada
+2025-05-16,Villa María del Triunfo,19.6,79.3,1.5,13.6,Moderada
+2025-05-17,Villa María del Triunfo,19.9,93.3,3.1,9.2,Buena
+2025-05-18,Villa María del Triunfo,20.6,88.7,1.4,16.1,Moderada
+2025-05-19,Villa María del Triunfo,20.4,87.2,1.5,20.2,Moderada
+2025-05-20,Villa María del Triunfo,17.8,84.1,3.0,12.7,Moderada
+2025-05-21,Villa María del Triunfo,19.1,88.6,2.9,16.1,Moderada
+2025-05-22,Villa María del Triunfo,20.2,89.3,2.7,13.9,Moderada
+2025-05-23,Villa María del Triunfo,19.6,84.1,1.6,15.3,Moderada
+2025-05-24,Villa María del Triunfo,19.3,86.0,3.2,11.1,Buena
+2025-05-25,Villa María del Triunfo,20.3,89.3,2.2,14.3,Moderada
+2025-05-26,Villa María del Triunfo,19.3,90.3,2.7,11.8,Buena
+2025-05-27,Villa María del Triunfo,19.6,91.6,2.2,17.2,Moderada
+2025-05-28,Villa María del Triunfo,19.9,80.9,2.6,9.9,Buena
+2025-05-29,Villa María del Triunfo,19.0,89.3,2.5,13.9,Moderada
+2025-05-30,Villa María del Triunfo,19.9,84.8,2.3,15.5,Moderada
+2025-05-31,Villa María del Triunfo,18.9,85.2,2.1,11.2,Buena
+2025-06-01,Villa María del Triunfo,17.3,94.3,2.4,10.0,Buena
+2025-06-02,Villa María del Triunfo,16.8,87.6,3.1,11.0,Buena
+2025-06-03,Villa María del Triunfo,19.0,89.4,2.5,10.2,Buena
+2025-06-04,Villa María del Triunfo,18.8,86.7,2.7,10.2,Buena
+2025-06-05,Villa María del Triunfo,18.1,89.4,2.1,15.1,Moderada
+2025-06-06,Villa María del Triunfo,17.8,85.4,3.2,12.4,Buena
+2025-06-07,Villa María del Triunfo,17.4,90.3,1.8,12.8,Moderada
+2025-06-08,Villa María del Triunfo,18.8,81.2,2.8,,
+2025-06-09,Villa María del Triunfo,17.8,89.6,2.5,11.3,Buena
+2025-06-10,Villa María del Triunfo,18.6,88.5,1.4,16.9,Moderada
+2025-06-11,Villa María del Triunfo,19.1,94.7,2.6,10.9,Buena
+2025-06-12,Villa María del Triunfo,18.4,91.4,2.6,14.3,Moderada
+2025-06-13,Villa María del Triunfo,18.3,87.7,1.8,11.3,Buena
+2025-06-14,Villa María del Triunfo,18.3,88.7,2.5,9.5,Buena
+2025-06-15,Villa María del Triunfo,18.5,96.2,2.2,12.5,Buena
+2025-06-16,Villa María del Triunfo,18.2,96.1,1.6,19.0,Moderada
+2025-06-17,Villa María del Triunfo,17.4,85.8,2.2,16.5,Moderada
+2025-06-18,Villa María del Triunfo,19.4,89.8,2.0,20.7,Moderada
+2025-06-19,Villa María del Triunfo,17.7,85.7,1.1,24.3,Moderada
+2025-06-20,Villa María del Triunfo,18.8,97.7,1.4,25.2,Mala
+2025-06-21,Villa María del Triunfo,18.1,91.2,1.2,23.6,Moderada
+2025-06-22,Villa María del Triunfo,18.6,87.8,2.6,9.2,Buena
+2025-06-23,Villa María del Triunfo,17.5,86.1,1.1,23.3,Moderada
+2025-06-24,Villa María del Triunfo,19.0,85.2,2.4,11.5,Buena
+2025-06-25,Villa María del Triunfo,18.3,85.5,1.7,17.9,Moderada
+2025-06-26,Villa María del Triunfo,17.9,96.1,2.2,13.2,Moderada
+2025-06-27,Villa María del Triunfo,19.0,90.5,2.6,14.7,Moderada
+2025-06-28,Villa María del Triunfo,17.5,87.5,2.1,10.8,Buena
+2025-06-29,Villa María del Triunfo,17.8,93.3,2.3,9.9,Buena
+2025-06-30,Villa María del Triunfo,16.8,94.7,2.1,14.3,Moderada
+2025-07-01,Villa María del Triunfo,17.1,83.1,3.1,9.3,Buena
+2025-07-02,Villa María del Triunfo,18.4,89.2,3.1,10.8,Buena
+2025-07-03,Villa María del Triunfo,18.0,91.9,2.6,12.8,Moderada
+2025-07-04,Villa María del Triunfo,17.1,96.7,1.7,17.4,Moderada
+2025-07-05,Villa María del Triunfo,17.3,90.6,1.9,,
+2025-07-06,Villa María del Triunfo,17.2,,2.2,8.6,Buena
+2025-07-07,Villa María del Triunfo,15.9,89.5,2.5,13.8,Moderada
+2025-07-08,Villa María del Triunfo,17.8,81.3,1.4,20.3,Moderada
+2025-07-09,Villa María del Triunfo,16.5,91.4,1.8,16.0,Moderada
+2025-07-10,Villa María del Triunfo,16.8,91.2,2.3,12.6,Moderada
+2025-07-11,Villa María del Triunfo,16.5,90.1,1.5,18.5,Moderada
+2025-07-12,Villa María del Triunfo,19.4,94.4,2.6,10.9,Buena
+2025-07-13,Villa María del Triunfo,15.7,83.7,3.0,8.0,Buena
+2025-07-14,Villa María del Triunfo,16.7,88.3,1.6,13.5,Moderada
+2025-07-15,Villa María del Triunfo,17.3,85.4,1.8,12.6,Moderada
+2025-07-16,Villa María del Triunfo,17.7,88.1,2.1,14.4,Moderada
+2025-07-17,Villa María del Triunfo,17.2,87.9,2.5,13.3,Moderada
+2025-07-18,Villa María del Triunfo,17.2,89.3,1.7,13.4,Moderada
+2025-07-19,Villa María del Triunfo,17.9,90.8,2.5,11.9,Buena
+2025-07-20,Villa María del Triunfo,17.3,91.8,2.8,11.6,Buena
+2025-07-21,Villa María del Triunfo,17.2,94.5,2.3,15.1,Moderada
+2025-07-22,Villa María del Triunfo,17.5,90.0,1.8,,
+2025-07-23,Villa María del Triunfo,19.6,87.5,2.2,11.0,Buena
+2025-07-24,Villa María del Triunfo,16.9,95.2,1.8,15.2,Moderada
+2025-07-25,Villa María del Triunfo,16.0,86.0,1.2,20.8,Moderada
+2025-07-26,Villa María del Triunfo,19.5,87.5,1.2,18.3,Moderada
+2025-07-27,Villa María del Triunfo,16.7,94.2,2.0,11.7,Buena
+2025-07-28,Villa María del Triunfo,17.2,92.0,2.1,13.3,Moderada
+2025-07-29,Villa María del Triunfo,17.1,83.9,2.4,,
+2025-07-30,Villa María del Triunfo,16.9,92.0,2.4,14.4,Moderada
+2025-07-31,Villa María del Triunfo,17.2,93.7,2.8,13.1,Moderada
+2025-08-01,Villa María del Triunfo,17.7,93.0,2.0,11.3,Buena
+2025-08-02,Villa María del Triunfo,17.3,92.2,3.0,9.0,Buena
+2025-08-03,Villa María del Triunfo,16.3,91.8,2.3,8.6,Buena
+2025-08-04,Villa María del Triunfo,17.3,82.6,1.7,16.1,Moderada
+2025-08-05,Villa María del Triunfo,18.5,85.1,2.1,11.9,Buena
+2025-08-06,Villa María del Triunfo,18.4,88.0,2.0,16.0,Moderada
+2025-08-07,Villa María del Triunfo,16.7,92.9,1.4,17.3,Moderada
+2025-08-08,Villa María del Triunfo,15.7,85.8,2.8,10.8,Buena
+2025-08-09,Villa María del Triunfo,16.7,87.0,2.2,12.2,Buena
+2025-08-10,Villa María del Triunfo,17.8,79.5,1.8,10.4,Buena
+2025-08-11,Villa María del Triunfo,16.9,91.6,2.5,11.9,Buena
+2025-08-12,Villa María del Triunfo,16.6,89.0,3.0,9.6,Buena
+2025-08-13,Villa María del Triunfo,16.9,90.7,3.2,9.9,Buena
+2025-08-14,Villa María del Triunfo,17.8,94.9,2.3,12.9,Moderada
+2025-08-15,Villa María del Triunfo,16.7,89.0,2.8,11.5,Buena
+2025-08-16,Villa María del Triunfo,17.2,85.5,1.7,17.8,Moderada
+2025-08-17,Villa María del Triunfo,16.9,86.9,3.2,8.8,Buena
+2025-08-18,Villa María del Triunfo,17.5,89.4,2.1,12.7,Moderada
+2025-08-19,Villa María del Triunfo,15.9,89.6,2.5,16.3,Moderada
+2025-08-20,Villa María del Triunfo,17.1,80.7,2.2,16.6,Moderada
+2025-08-21,Villa María del Triunfo,17.7,86.8,2.7,9.6,Buena
+2025-08-22,Villa María del Triunfo,15.9,88.6,2.4,9.5,Buena
+2025-08-23,Villa María del Triunfo,16.1,90.0,2.1,13.7,Moderada
+2025-08-24,Villa María del Triunfo,16.0,92.9,1.6,18.4,Moderada
+2025-08-25,Villa María del Triunfo,15.6,85.6,2.6,,
+2025-08-26,Villa María del Triunfo,17.3,92.3,2.3,11.1,Buena
+2025-08-27,Villa María del Triunfo,16.6,85.2,1.5,16.0,Moderada
+2025-08-28,Villa María del Triunfo,16.1,91.3,1.5,17.7,Moderada
+2025-08-29,Villa María del Triunfo,16.6,95.6,2.5,15.8,Moderada
+2025-08-30,Villa María del Triunfo,16.4,90.2,1.7,13.4,Moderada
+2025-08-31,Villa María del Triunfo,16.8,87.1,1.6,10.5,Buena
+2025-09-01,Villa María del Triunfo,15.2,85.8,2.8,7.2,Buena
+2025-09-02,Villa María del Triunfo,16.0,97.2,2.0,13.5,Moderada
+2025-09-03,Villa María del Triunfo,17.6,92.7,1.5,13.3,Moderada
+2025-09-04,Villa María del Triunfo,15.8,99.8,1.4,14.0,Moderada
+2025-09-05,Villa María del Triunfo,16.3,84.0,3.2,11.4,Buena
+2025-09-06,Villa María del Triunfo,16.7,84.7,1.1,13.8,Moderada
+2025-09-07,Villa María del Triunfo,16.8,87.4,2.5,8.5,Buena
+2025-09-08,Villa María del Triunfo,17.4,88.7,1.7,13.2,Moderada
+2025-09-09,Villa María del Triunfo,17.1,93.6,2.9,7.7,Buena
+2025-09-10,Villa María del Triunfo,16.0,87.0,1.8,13.4,Moderada
+2025-09-11,Villa María del Triunfo,17.4,94.4,2.6,10.4,Buena
+2025-09-12,Villa María del Triunfo,18.1,91.9,2.4,12.5,Buena
+2025-09-13,Villa María del Triunfo,17.2,88.8,1.9,11.8,Buena
+2025-09-14,Villa María del Triunfo,18.1,89.8,3.2,5.2,Buena
+2025-09-15,Villa María del Triunfo,17.1,89.8,2.0,16.3,Moderada
+2025-09-16,Villa María del Triunfo,17.0,88.4,2.4,7.3,Buena
+2025-09-17,Villa María del Triunfo,16.5,93.9,2.0,10.7,Buena
+2025-09-18,Villa María del Triunfo,18.1,95.4,2.7,9.2,Buena
+2025-09-19,Villa María del Triunfo,16.9,86.8,1.8,9.8,Buena
+2025-09-20,Villa María del Triunfo,16.6,85.9,1.5,12.4,Buena
+2025-09-21,Villa María del Triunfo,17.3,96.8,2.0,11.0,Buena
+2025-09-22,Villa María del Triunfo,17.4,89.0,2.8,10.0,Buena
+2025-09-23,Villa María del Triunfo,17.4,89.0,2.2,8.5,Buena
+2025-09-24,Villa María del Triunfo,16.5,87.5,1.7,,
+2025-09-25,Villa María del Triunfo,18.1,86.4,2.6,,
+2025-09-26,Villa María del Triunfo,16.9,87.2,2.8,8.1,Buena
+2025-09-27,Villa María del Triunfo,17.9,89.0,2.0,8.3,Buena
+2025-09-28,Villa María del Triunfo,17.3,93.6,2.6,12.1,Buena
+2025-09-29,Villa María del Triunfo,18.2,88.8,2.2,10.8,Buena
+2025-09-30,Villa María del Triunfo,16.4,94.7,2.6,10.9,Buena
+2025-10-01,Villa María del Triunfo,18.5,93.9,2.7,7.2,Buena
+2025-10-02,Villa María del Triunfo,19.2,90.9,2.4,7.4,Buena
+2025-10-03,Villa María del Triunfo,18.2,88.4,1.8,7.0,Buena
+2025-10-04,Villa María del Triunfo,17.3,83.1,2.2,7.5,Buena
+2025-10-05,Villa María del Triunfo,17.9,,1.9,6.8,Buena
+2025-10-06,Villa María del Triunfo,18.5,89.4,2.2,8.1,Buena
+2025-10-07,Villa María del Triunfo,19.8,86.9,2.2,7.1,Buena
+2025-10-08,Villa María del Triunfo,18.1,86.4,2.6,5.5,Buena
+2025-10-09,Villa María del Triunfo,17.2,86.4,2.5,6.6,Buena
+2025-10-10,Villa María del Triunfo,17.9,87.2,3.1,6.1,Buena
+2025-10-11,Villa María del Triunfo,18.3,84.8,2.9,6.0,Buena
+2025-10-12,Villa María del Triunfo,18.7,89.9,3.0,,
+2025-10-13,Villa María del Triunfo,18.2,91.3,2.2,7.3,Buena
+2025-10-14,Villa María del Triunfo,18.1,88.7,2.1,7.9,Buena
+2025-10-15,Villa María del Triunfo,17.9,78.1,2.5,6.0,Buena
+2025-10-16,Villa María del Triunfo,17.9,92.7,1.9,8.1,Buena
+2025-10-17,Villa María del Triunfo,15.9,85.1,2.4,7.0,Buena
+2025-10-18,Villa María del Triunfo,18.9,90.4,2.6,6.1,Buena
+2025-10-19,Villa María del Triunfo,18.8,,2.1,5.0,Buena
+2025-10-20,Villa María del Triunfo,17.6,90.0,4.0,5.7,Buena
+2025-10-21,Villa María del Triunfo,17.4,82.3,2.9,4.7,Buena
+2025-10-22,Villa María del Triunfo,18.4,90.3,2.9,6.5,Buena
+2025-10-23,Villa María del Triunfo,18.5,87.7,2.1,10.2,Buena
+2025-10-24,Villa María del Triunfo,17.7,90.1,1.1,14.4,Moderada
+2025-10-25,Villa María del Triunfo,19.2,87.1,2.9,6.3,Buena
+2025-10-26,Villa María del Triunfo,17.5,89.2,2.1,6.4,Buena
+2025-10-27,Villa María del Triunfo,18.9,90.9,2.2,7.1,Buena
+2025-10-28,Villa María del Triunfo,17.5,,2.0,9.0,Buena
+2025-10-29,Villa María del Triunfo,18.6,86.6,3.2,5.7,Buena
+2025-10-30,Villa María del Triunfo,17.8,83.1,3.2,5.1,Buena
+2025-10-31,Villa María del Triunfo,18.3,86.7,2.0,7.3,Buena
+2025-11-01,Villa María del Triunfo,20.5,83.8,2.1,8.9,Buena
+2025-11-02,Villa María del Triunfo,19.3,96.8,2.9,7.5,Buena
+2025-11-03,Villa María del Triunfo,20.5,75.6,2.8,9.2,Buena
+2025-11-04,Villa María del Triunfo,19.3,76.1,2.5,9.5,Buena
+2025-11-05,Villa María del Triunfo,19.7,79.6,2.3,7.7,Buena
+2025-11-06,Villa María del Triunfo,19.7,88.4,3.3,8.1,Buena
+2025-11-07,Villa María del Triunfo,18.3,77.7,3.0,5.8,Buena
+2025-11-08,Villa María del Triunfo,19.2,84.2,2.0,7.8,Buena
+2025-11-09,Villa María del Triunfo,19.3,85.0,3.3,6.8,Buena
+2025-11-10,Villa María del Triunfo,19.5,,2.1,8.4,Buena
+2025-11-11,Villa María del Triunfo,19.7,84.3,1.4,10.5,Buena
+2025-11-12,Villa María del Triunfo,20.4,,1.8,14.0,Moderada
+2025-11-13,Villa María del Triunfo,19.4,84.5,2.9,7.4,Buena
+2025-11-14,Villa María del Triunfo,18.8,91.5,3.3,9.2,Buena
+2025-11-15,Villa María del Triunfo,19.9,79.0,3.5,5.3,Buena
+2025-11-16,Villa María del Triunfo,19.6,76.4,1.5,9.2,Buena
+2025-11-17,Villa María del Triunfo,18.8,75.0,3.0,9.3,Buena
+2025-11-18,Villa María del Triunfo,20.5,82.0,2.7,8.7,Buena
+2025-11-19,Villa María del Triunfo,20.3,81.6,2.7,8.0,Buena
+2025-11-20,Villa María del Triunfo,19.8,82.5,2.6,9.8,Buena
+2025-11-21,Villa María del Triunfo,20.4,84.9,3.7,6.2,Buena
+2025-11-22,Villa María del Triunfo,20.7,85.2,4.7,,
+2025-11-23,Villa María del Triunfo,18.8,84.7,2.9,9.1,Buena
+2025-11-24,Villa María del Triunfo,18.9,86.6,3.4,8.3,Buena
+2025-11-25,Villa María del Triunfo,18.6,88.6,3.4,8.4,Buena
+2025-11-26,Villa María del Triunfo,19.6,83.9,2.7,9.0,Buena
+2025-11-27,Villa María del Triunfo,19.4,79.6,2.1,8.0,Buena
+2025-11-28,Villa María del Triunfo,19.6,82.9,2.8,8.4,Buena
+2025-11-29,Villa María del Triunfo,18.9,88.9,2.5,8.0,Buena
+2025-11-30,Villa María del Triunfo,19.8,75.7,2.2,7.8,Buena
+2025-12-01,Villa María del Triunfo,19.8,84.5,3.7,8.1,Buena
+2025-12-02,Villa María del Triunfo,21.4,84.5,2.5,11.8,Buena
+2025-12-03,Villa María del Triunfo,20.7,78.1,2.3,10.7,Buena
+2025-12-04,Villa María del Triunfo,22.1,79.3,2.0,9.1,Buena
+2025-12-05,Villa María del Triunfo,21.5,87.4,3.0,9.1,Buena
+2025-12-06,Villa María del Triunfo,21.8,79.0,2.6,7.5,Buena
+2025-12-07,Villa María del Triunfo,22.3,69.8,3.3,5.4,Buena
+2025-12-08,Villa María del Triunfo,20.9,86.8,2.4,10.2,Buena
+2025-12-09,Villa María del Triunfo,21.1,81.7,2.5,7.9,Buena
+2025-12-10,Villa María del Triunfo,20.5,85.1,2.8,10.7,Buena
+2025-12-11,Villa María del Triunfo,21.0,77.4,3.8,7.2,Buena
+2025-12-12,Villa María del Triunfo,20.8,84.4,2.4,10.0,Buena
+2025-12-13,Villa María del Triunfo,21.2,80.0,3.0,11.3,Buena
+2025-12-14,Villa María del Triunfo,21.5,70.5,3.0,6.4,Buena
+2025-12-15,Villa María del Triunfo,21.2,81.0,2.8,9.3,Buena
+2025-12-16,Villa María del Triunfo,21.7,77.8,2.2,15.8,Moderada
+2025-12-17,Villa María del Triunfo,20.6,80.4,1.9,12.0,Buena
+2025-12-18,Villa María del Triunfo,20.5,78.2,3.4,8.7,Buena
+2025-12-19,Villa María del Triunfo,21.7,72.9,3.9,5.5,Buena
+2025-12-20,Villa María del Triunfo,22.4,84.1,3.1,7.1,Buena
+2025-12-21,Villa María del Triunfo,21.3,78.1,2.8,7.2,Buena
+2025-12-22,Villa María del Triunfo,19.6,84.5,2.8,9.6,Buena
+2025-12-23,Villa María del Triunfo,20.8,81.4,2.3,7.7,Buena
+2025-12-24,Villa María del Triunfo,21.5,82.1,2.7,,
+2025-12-25,Villa María del Triunfo,21.3,74.1,2.2,8.7,Buena
+2025-12-26,Villa María del Triunfo,21.9,78.5,2.5,12.5,Buena
+2025-12-27,Villa María del Triunfo,21.5,81.4,2.6,8.3,Buena
+2025-12-28,Villa María del Triunfo,19.5,83.9,3.1,8.0,Buena
+2025-12-29,Villa María del Triunfo,21.1,82.9,1.9,11.2,Buena
+2025-12-30,Villa María del Triunfo,20.3,87.1,3.3,6.8,Buena
+2025-12-31,Villa María del Triunfo,20.0,79.5,2.5,8.2,Buena

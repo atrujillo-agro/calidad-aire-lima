@@ -1,0 +1,57 @@
+{
+  "clasificacion": {
+    "mejor_modelo": "Random Forest",
+    "metricas": [
+      {
+        "Modelo": "Random Forest",
+        "Accuracy": 0.8517,
+        "Precisión": 0.8833,
+        "Recall": 0.8268,
+        "F1": 0.8488,
+        "F1 (validación cruzada)": 0.8153
+      },
+      {
+        "Modelo": "Regresión Logística",
+        "Accuracy": 0.8086,
+        "Precisión": 0.8241,
+        "Recall": 0.8018,
+        "F1": 0.8117,
+        "F1 (validación cruzada)": 0.7972
+      },
+      {
+        "Modelo": "Árbol de Decisión",
+        "Accuracy": 0.7656,
+        "Precisión": 0.7661,
+        "Recall": 0.7543,
+        "F1": 0.7593,
+        "F1 (validación cruzada)": 0.7924
+      }
+    ]
+  },
+  "regresion": {
+    "mejor_modelo": "Random Forest",
+    "metricas": [
+      {
+        "Modelo": "Random Forest",
+        "MAE (µg/m³)": 3.3136,
+        "RMSE (µg/m³)": 4.6018,
+        "R²": 0.8694,
+        "R² (validación cruzada)": 0.8741
+      },
+      {
+        "Modelo": "Árbol de Decisión",
+        "MAE (µg/m³)": 4.0376,
+        "RMSE (µg/m³)": 5.5502,
+        "R²": 0.8101,
+        "R² (validación cruzada)": 0.7801
+      },
+      {
+        "Modelo": "Regresión Lineal",
+        "MAE (µg/m³)": 5.6948,
+        "RMSE (µg/m³)": 7.2284,
+        "R²": 0.6779,
+        "R² (validación cruzada)": 0.6913
+      }
+    ]
+  }
+}
