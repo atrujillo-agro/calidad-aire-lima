@@ -1,6 +1,8 @@
 # Calidad del aire en Lima
 
-La app predice la concentración de PM2.5 y la categoría de calidad del aire (INCA) según la estación, la fecha y el clima. Los modelos se entrenaron con datos diarios simulados.
+La app predice la concentración de PM2.5 y la categoría de calidad del aire (INCA) según la estación, la fecha y el clima.
+
+Para preparar el CSV se tomaron como referencia los valores mensuales de PM2.5 calculados a partir de registros del SENAMHI que publica el INEI. [Boletines de Estadísticas Ambientales](https://www.inei.gob.pe/biblioteca-virtual/boletines/estadisticas-ambientales/)
 
 ## Requisitos del proyecto
 
